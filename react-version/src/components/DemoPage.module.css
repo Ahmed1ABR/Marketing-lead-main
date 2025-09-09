@@ -1,0 +1,140 @@
+/* DemoPage.module.css */
+/* ===== Tokens ===== */
+:root{
+    --brand:#f07057;--heading-dark:#2E363F;--body-gray:#4A4A4A;--field-border:#E4E6EB;
+    --white:#fff;--black:#000;--radius-soft:10px;--radius-input:6px;--radius-button:8px;
+    --shadow-card:0 10px 30px rgba(0,0,0,.06);--shadow-btn:0 6px 16px rgba(240,112,87,.28);
+  }
+  
+  /* ===== Page bg (dotted) ===== */
+  .page {
+    min-height: 100dvh;
+    background-color: #f8f8f8;
+  
+    /* Layer 1 = dotted pattern, Layer 2 = image */
+    background-image:
+      radial-gradient(circle at 1px 1px, rgba(0,0,0,0.0.3) 1px, transparent 0),
+      url("/background-image.png"); /* match the exact filename & path */
+  
+    /* Give EACH layer its own values (first = dots, second = image) */
+    background-size: 20px 20px, cover;
+    background-repeat: repeat, no-repeat;
+    background-position: 0 0, center;
+  
+    color: var(--body-gray);
+    font-family: 'Open Sans', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-size: 15px;
+  }
+  
+  
+  /* ===== Grid wrapper ===== */
+  .wrap{
+    max-width:1200px;margin:0 auto;padding:250px 0 200px;
+    display:grid;grid-template-columns:1.1fr 0.9fr;gap:60px;align-items:center;
+  }
+  @media (max-width:1024px){.wrap{grid-template-columns:1fr;gap:28px;padding:100px 24px}} 
+  @media (max-width:768px){.wrap{padding:80px 16px}}
+  
+  /* ===== Left hero ===== */
+  .hero{display:grid;align-content:center;gap:16px}
+  .heroTick{max-width:420px;width:100%;height:auto;justify-self:start;filter:drop-shadow(0 6px 12px rgba(0,0,0,.08))}
+  .heroTitle{
+    font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:45px;line-height:1.2;letter-spacing:.2px;margin:0;color:var(--heading-dark);
+  }
+  
+  /* ===== Right card (form) ===== */
+  .card{
+    max-width:1000px;margin-left:auto;border:1px solid var(--brand);border-radius:var(--radius-soft);
+    background:var(--white);box-shadow:var(--shadow-card);padding:50px;
+  }
+  .brandLink{display:inline-block}
+  .brand{display:block;width:100%;max-width:320px;height:auto;margin:0 auto 50px}
+  .cardTitle{
+    font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:30px;line-height:1.45;letter-spacing:.1px;
+    text-align:center;color:var(--heading-dark);white-space:nowrap;margin:0 0 50px;
+    overflow-wrap: anywhere;
+    white-space: normal;          /* was: nowrap */
+      /* ensures long tokens wrap */
+    word-break: normal;
+  }
+  
+  /* ===== Form layout ===== */
+  .form{margin-top:28px}
+  .row{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px; align-items: center;}
+  .rowSingle{display:grid;grid-template-columns:1fr;gap:8px;margin-bottom:14px}
+  @media (max-width:560px){.row{grid-template-columns:1fr}}
+  
+  /* ===== Fields ===== */
+  .input,.select{
+    width:100%;height:47px;border:1px solid #69727d;border-radius:var(--radius-input);background:var(--white);
+    line-height:1.4;color:var(--body-gray);outline:none;
+  }
+  .input{padding:6px 16px;font-family:'Open Sans',system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-size:15px}
+  .input::placeholder{color:#8B9098;opacity:1}
+  .label{
+    font-family:'Open Sans',system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-weight:400;font-size:15px;
+    line-height:1.2;margin:0 0 6px;color:var(--body-gray);
+  }
+  .select{
+    appearance:none;-webkit-appearance:none;-moz-appearance:none;padding:12px 16px;
+    font-family:'Raleway',system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-size:12px;color:var(--black);
+     line-height: 1.4; 
+     display: flex;
+     align-items: center; 
+     justify-content: space-between;
+     line-height: 23px;
+
+    
+  }
+  
+  /* ===== Submit ===== */
+  .submit{
+    margin-top:8px;width:100%;height:46px;border-radius:var(--radius-button);background:var(--brand);border:1px solid var(--brand);
+    box-shadow:var(--shadow-btn);color:var(--white);font-family:'Raleway',system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    font-weight:600;font-size:14px;display:inline-flex;align-items:center;justify-content:center;gap:8px;cursor:pointer;transition:all .2s ease;
+  }
+  .submit:hover{background:#e05a42;box-shadow:0 8px 20px rgba(240,112,87,.4)}
+  .input:hover,.select:hover{border-color:#d9dbe2}
+  .input:focus-visible,.select:focus-visible,.submit:focus-visible{
+    outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(240,112,87,.2)
+  }
+
+  /* ===== Additional classes needed ===== */
+  .selectWrap {
+    position: relative;
+  }
+  
+  .caret {
+    position: absolute;
+    right: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 0; 
+    height: 0;
+    border-left: 6px solid transparent;
+    border-right: 6px solid transparent;
+    border-top: 6px solid var(--black);
+    pointer-events: none;
+    opacity: 0.8;
+  }
+
+  .checkLabel {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+    font-family: 'Open Sans', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-size: 14px;
+    color: var(--body-gray);
+  }
+
+  .submitText {
+    line-height: 1;
+  }
+
+  .submitIcon {
+    width: 15px;
+    height: 15px;
+    fill: currentColor;
+  }
+  

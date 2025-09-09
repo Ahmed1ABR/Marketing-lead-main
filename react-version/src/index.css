@@ -1,0 +1,258 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --e-global-color-primary: #FFFFFF;
+    --e-global-color-secondary: #F07057;
+    --e-global-color-text: #000000;
+    --e-global-color-accent: #2E363F;
+
+    /* Typography bits actually used by the footer */
+    --e-global-typography-text-font-family: "Open Sans", sans-serif;
+    --e-global-typography-text-font-size: 14px;
+    --e-global-typography-text-line-height: 1.8;
+    --e-global-typography-accent-letter-spacing: 10px;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+  }
+  
+  body {
+    font-family: 'Raleway', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    line-height: 1.6;
+    overflow-x: hidden;
+    width: 100%;
+    max-width: 100%;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 600;
+    line-height: 1.2;
+  }
+}
+
+@layer components {
+  .container {
+    @apply w-full max-w-7xl mx-auto px-4;
+  }
+  
+  .btn-primary {
+    @apply bg-primary-500 hover:bg-primary-600 text-white px-6 py-3 rounded-lg font-semibold transition-all duration-300 transform hover:scale-105 hover:shadow-xl;
+  }
+  
+  .btn-secondary {
+    @apply bg-secondary-700 hover:bg-secondary-600 text-white px-6 py-3 rounded-lg font-semibold transition-all duration-300 border border-secondary-600 hover:border-secondary-500;
+  }
+  
+  .card {
+    @apply bg-white rounded-xl shadow-lg p-6 hover:shadow-xl transition-shadow duration-300;
+  }
+  
+  .severity-critical {
+    @apply bg-red-500 text-white px-3 py-1 rounded-full text-xs font-semibold;
+  }
+  
+  .severity-high {
+    @apply bg-primary-500 text-white px-3 py-1 rounded-full text-xs font-semibold;
+  }
+  
+  .severity-medium {
+    @apply bg-yellow-500 text-white px-3 py-1 rounded-full text-xs font-semibold;
+  }
+  
+  .severity-low {
+    @apply bg-green-500 text-white px-3 py-1 rounded-full text-xs font-semibold;
+  }
+
+  .severity-emerging {
+    @apply bg-green-500 text-white px-3 py-1 rounded-full text-xs font-semibold;
+  }
+
+  .severity-info {
+    @apply bg-blue-500 text-white px-3 py-1 rounded-full text-xs font-semibold;
+  }
+
+  /* Original CSS Classes */
+  .hero {
+    @apply bg-secondary-900 text-white py-20;
+  }
+
+  .hero-content {
+    @apply text-center max-w-4xl mx-auto;
+  }
+
+  .trends {
+    @apply py-20 bg-secondary-800 text-white;
+  }
+
+  .trends-grid {
+    @apply grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6;
+  }
+
+  /* Original CSS Grid Layout */
+  .trends-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 30px;
+  }
+
+  @media (max-width: 992px) {
+    .trends-grid {
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    }
+  }
+
+  .statistics-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    margin-top: 40px;
+  }
+
+  .trend-card {
+    @apply card bg-secondary-700 border border-secondary-600 hover:border-primary-500 transition-all duration-300 cursor-pointer group;
+  }
+
+  .trend-header {
+    @apply flex items-start justify-between mb-4;
+  }
+
+  .trend-footer {
+    @apply flex items-center justify-between;
+  }
+
+  .learn-more {
+    @apply text-primary-400 text-sm font-medium group-hover:text-primary-300 transition-colors duration-300;
+  }
+
+  .statistics {
+    @apply py-20 bg-gray-50;
+  }
+
+  .statistics-grid {
+    @apply grid grid-cols-1 lg:grid-cols-2 gap-8;
+  }
+
+  .chart-container {
+    @apply card;
+  }
+
+  .statistics-footnotes {
+    @apply mt-12 space-y-2;
+  }
+
+  .footnote {
+    @apply text-gray-500 text-sm;
+  }
+
+  .statistics-cta {
+    @apply text-center mt-8;
+  }
+
+  .custom-report {
+    @apply py-20 bg-gray-50;
+  }
+
+  .report-builder {
+    @apply max-w-4xl mx-auto;
+  }
+
+  .report-intro {
+    @apply text-center mb-12;
+  }
+
+  .form-section {
+    @apply mb-6;
+  }
+
+  .form-row {
+    @apply grid grid-cols-1 md:grid-cols-2 gap-6;
+  }
+
+  .form-group {
+    @apply mb-6;
+  }
+
+  .form-group.full-width {
+    @apply col-span-1 md:col-span-2;
+  }
+
+  .checkbox-grid {
+    @apply grid grid-cols-1 md:grid-cols-2 gap-3;
+  }
+
+  .checkbox-item {
+    @apply flex items-center space-x-2 cursor-pointer;
+  }
+
+  .checkbox-consent {
+    @apply flex items-start space-x-3;
+  }
+
+  .form-actions {
+    @apply pt-4;
+  }
+
+  .testimonial-container {
+    @apply text-center;
+  }
+
+  .testimonial-gif {
+    @apply mx-auto max-w-full h-auto;
+  }
+
+  .footer-content {
+    @apply grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12;
+  }
+
+  .footer-logo {
+    @apply lg:col-span-1;
+  }
+
+  .footer-links {
+    @apply grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8;
+  }
+
+  .footer-column {
+    @apply space-y-3;
+  }
+
+  .footer-bottom {
+    @apply border-t border-secondary-700 pt-8;
+  }
+
+  .footer-social {
+    @apply flex space-x-4;
+  }
+
+  .accent-text {
+    @apply text-primary-600 text-lg font-semibold mb-4;
+  }
+
+  .section-intro {
+    @apply text-lg text-gray-600 max-w-3xl mx-auto;
+  }
+
+  .btn-contact {
+    @apply bg-primary-500 hover:bg-primary-600 text-white px-4 py-2 rounded-lg transition-colors duration-300;
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    @apply bg-gradient-to-r from-primary-500 to-primary-600 bg-clip-text text-transparent;
+  }
+  
+  .bg-pattern {
+    background-image: radial-gradient(circle, rgba(255, 255, 255, 0.1) 2px, transparent 2px);
+    background-size: 60px 60px;
+  }
+}

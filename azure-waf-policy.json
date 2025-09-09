@@ -1,0 +1,104 @@
+{
+  "name": "marketing-form-waf-policy",
+  "type": "Microsoft.Network/ApplicationGatewayWebApplicationFirewallPolicies",
+  "apiVersion": "2023-02-01",
+  "location": "global",
+  "properties": {
+    "policySettings": {
+      "enabledState": "Enabled",
+      "mode": "Prevention",
+      "requestBodyCheck": "Enabled",
+      "maxRequestBodySizeInKb": 128,
+      "fileUploadLimitInMb": 100,
+      "maxFileUploadInMb": 100
+    },
+    "managedRules": {
+      "managedRuleSets": [
+        {
+          "ruleSetType": "OWASP",
+          "ruleSetVersion": "3.2",
+          "ruleGroupOverrides": [
+            {
+              "ruleGroupName": "REQUEST-942-APPLICATION-ATTACK-SQLI",
+              "rules": [
+                {
+                  "ruleId": "942100",
+                  "state": "Enabled",
+                  "action": "Block"
+                }
+              ]
+            },
+            {
+              "ruleGroupName": "REQUEST-941-APPLICATION-ATTACK-XSS",
+              "rules": [
+                {
+                  "ruleId": "941100",
+                  "state": "Enabled",
+                  "action": "Block"
+                }
+              ]
+            },
+            {
+              "ruleGroupName": "REQUEST-920-PROTOCOL-ENFORCEMENT",
+              "rules": [
+                {
+                  "ruleId": "920300",
+                  "state": "Enabled",
+                  "action": "Block"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "customRules": [
+      {
+        "name": "RateLimitRule",
+        "priority": 1,
+        "ruleType": "RateLimitRule",
+        "rateLimitDuration": "PT1M",
+        "rateLimitThreshold": 100,
+        "matchConditions": [
+          {
+            "matchVariables": [
+              {
+                "variableName": "RemoteAddr"
+              }
+            ],
+            "operator": "IPMatch",
+            "matchValues": [
+              "0.0.0.0/0"
+            ]
+          }
+        ],
+        "action": "Block"
+      },
+      {
+        "name": "BlockSuspiciousUserAgents",
+        "priority": 2,
+        "ruleType": "MatchRule",
+        "matchConditions": [
+          {
+            "matchVariables": [
+              {
+                "variableName": "RequestHeaders",
+                "selector": "User-Agent"
+              }
+            ],
+            "operator": "Contains",
+            "matchValues": [
+              "sqlmap",
+              "nikto",
+              "nmap",
+              "scanner",
+              "bot",
+              "crawler"
+            ]
+          }
+        ],
+        "action": "Block"
+      }
+    ]
+  }
+}

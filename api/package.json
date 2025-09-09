@@ -1,0 +1,23 @@
+{
+  "name": "cybersecurity-form-api",
+  "version": "1.0.0",
+  "description": "Azure Functions API for cybersecurity form submissions",
+  "main": "dist/submit-form.js",
+  "scripts": {
+    "build": "tsc",
+    "build:watch": "tsc --watch",
+    "start": "npm run build && func start",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "node-fetch": "^2.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^18.0.0",
+    "@types/node-fetch": "^2.6.4",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+} 

@@ -1,0 +1,43 @@
+{
+  "security": {
+    "rateLimiting": {
+      "enabled": true,
+      "windowMs": 900000,
+      "maxRequests": 100,
+      "burstLimit": 20
+    },
+    "cors": {
+      "allowedOrigins": ["*"],
+      "allowedHeaders": ["Content-Type", "X-CSRF-Token"],
+      "allowedMethods": ["POST", "OPTIONS"],
+      "maxAge": 86400
+    },
+    "headers": {
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "DENY",
+      "X-XSS-Protection": "1; mode=block",
+      "Referrer-Policy": "strict-origin-when-cross-origin",
+      "Permissions-Policy": "geolocation=(), microphone=(), camera=()",
+      "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload"
+    },
+    "validation": {
+      "maxStringLength": 1000,
+      "maxEmailLength": 254,
+      "maxPhoneLength": 20,
+      "allowedCountries": [
+        "United States", "United Kingdom", "Canada", "Australia", "Germany",
+        "France", "Netherlands", "Singapore", "Japan", "India", "Brazil"
+      ]
+    },
+    "csrf": {
+      "enabled": true,
+      "tokenLength": 32,
+      "expiryMs": 86400000
+    },
+    "logging": {
+      "securityEvents": true,
+      "rateLimitEvents": true,
+      "validationErrors": true
+    }
+  }
+}
