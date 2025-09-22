@@ -1,0 +1,15 @@
+/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/publish/CybersecurityLandingPage
+/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/publish/appsettings.Development.json
+/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/publish/appsettings.json
+/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/publish/CybersecurityLandingPage.dll
+/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/publish/CybersecurityLandingPage.deps.json
+/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/publish/CybersecurityLandingPage.runtimeconfig.json
+/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/publish/CybersecurityLandingPage.pdb
+/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/publish/MailChimp.dll
+/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/publish/Microsoft.AspNetCore.OpenApi.dll
+/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/publish/Microsoft.OpenApi.dll
+/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/publish/ServiceStack.Text.dll
+/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/publish/Swashbuckle.AspNetCore.Swagger.dll
+/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/publish/Swashbuckle.AspNetCore.SwaggerGen.dll
+/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/publish/Swashbuckle.AspNetCore.SwaggerUI.dll
+/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/publish/System.Text.Json.dll

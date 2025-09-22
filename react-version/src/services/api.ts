@@ -66,23 +66,23 @@ async function apiCall<T>(endpoint: string, data: any): Promise<T> {
 
 // Free Plan Form API
 export const submitFreePlanForm = async (formData: FreePlanFormData): Promise<ApiResponse> => {
-  return apiCall<ApiResponse>('/free-plan-submit', formData);
+  return apiCall<ApiResponse>('/form/free-plan-submit', formData);
 };
 
 // Cybersecurity Form API
 export const submitCybersecurityForm = async (formData: CybersecurityFormData): Promise<ApiResponse> => {
-  return apiCall<ApiResponse>('/submit-form', formData);
+  return apiCall<ApiResponse>('/form/submit', formData);
 };
 
 // Demo Form API
 export const submitDemoForm = async (formData: DemoFormData): Promise<ApiResponse> => {
-  return apiCall<ApiResponse>('/demo-submit', formData);
+  return apiCall<ApiResponse>('/form/demo-submit', formData);
 };
 
 // Health check API
 export const checkApiHealth = async (): Promise<boolean> => {
   try {
-    const response = await fetch(`${API_BASE_URL}/health`);
+    const response = await fetch(`${API_BASE_URL}/form/health`);
     return response.ok;
   } catch {
     return false;

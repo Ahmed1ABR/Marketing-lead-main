@@ -1,0 +1,4050 @@
+{
+  "Version": 1,
+  "Hash": "cciHvF0j9/vc0/c7GqsflWO1Q5LDqMUbEUIIxbXVfBQ=",
+  "Source": "CybersecurityLandingPage",
+  "BasePath": "_content/CybersecurityLandingPage",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "CybersecurityLandingPage/wwwroot",
+      "Source": "CybersecurityLandingPage",
+      "ContentRoot": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/",
+      "BasePath": "_content/CybersecurityLandingPage",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/obj/Debug/net9.0/compressed/ac9frg66h0-n9cyqxp8ms.gz",
+      "SourceId": "CybersecurityLandingPage",
+      "SourceType": "Discovered",
+      "ContentRoot": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/obj/Debug/net9.0/compressed/",
+      "BasePath": "_content/CybersecurityLandingPage",
+      "RelativePath": "assets/index-b36bae81.js#[.{fingerprint=n9cyqxp8ms}]?.map.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/assets/index-b36bae81.js.map",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "eoc1d0d15c",
+      "Integrity": "ksw6vW8zB1fTqUZj8dAM2VBZnXikTCAWIVtnIY93YDQ=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/assets/index-b36bae81.js.map"
+    },
+    {
+      "Identity": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/obj/Debug/net9.0/compressed/bkmpmymx0v-guri556nwf.gz",
+      "SourceId": "CybersecurityLandingPage",
+      "SourceType": "Discovered",
+      "ContentRoot": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/obj/Debug/net9.0/compressed/",
+      "BasePath": "_content/CybersecurityLandingPage",
+      "RelativePath": "assets/index-b36bae81#[.{fingerprint=guri556nwf}]?.js.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/assets/index-b36bae81.js",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "5t4e7e9owk",
+      "Integrity": "JwHQwV4RpYbwcyDfCzhZd8qdC3Vz+epJj43zAA1Rak0=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/assets/index-b36bae81.js"
+    },
+    {
+      "Identity": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/obj/Debug/net9.0/compressed/egumbv5d7a-nto4jvg21z.gz",
+      "SourceId": "CybersecurityLandingPage",
+      "SourceType": "Discovered",
+      "ContentRoot": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/obj/Debug/net9.0/compressed/",
+      "BasePath": "_content/CybersecurityLandingPage",
+      "RelativePath": "assets/index-19971a1b#[.{fingerprint=nto4jvg21z}]?.js.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/assets/index-19971a1b.js",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "th3tesppyh",
+      "Integrity": "D7u3glXp1HiXICzrgZitAqVAl1ziYSgkx97IvFF5F2A=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/assets/index-19971a1b.js"
+    },
+    {
+      "Identity": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/obj/Debug/net9.0/compressed/fla2n1knet-2kw3l2wsk8.gz",
+      "SourceId": "CybersecurityLandingPage",
+      "SourceType": "Discovered",
+      "ContentRoot": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/obj/Debug/net9.0/compressed/",
+      "BasePath": "_content/CybersecurityLandingPage",
+      "RelativePath": "index#[.{fingerprint=2kw3l2wsk8}]?.html.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/index.html",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "2bzegmdbip",
+      "Integrity": "PmKVR1KCplZS2FxWBIJ5QHFyYE0IgCCvpM4Wk2brj4w=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/index.html"
+    },
+    {
+      "Identity": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/obj/Debug/net9.0/compressed/p3op0sw9u4-58mjm93gcq.gz",
+      "SourceId": "CybersecurityLandingPage",
+      "SourceType": "Discovered",
+      "ContentRoot": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/obj/Debug/net9.0/compressed/",
+      "BasePath": "_content/CybersecurityLandingPage",
+      "RelativePath": "site#[.{fingerprint=58mjm93gcq}]?.webmanifest.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/site.webmanifest",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "gydj79dekj",
+      "Integrity": "aEgsJDSmZL9bIIz0RsNVr+Fp09bIz8DNtaXSZRzXPlY=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/site.webmanifest"
+    },
+    {
+      "Identity": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/obj/Debug/net9.0/compressed/ua9wqkkm70-48sxzszk5k.gz",
+      "SourceId": "CybersecurityLandingPage",
+      "SourceType": "Discovered",
+      "ContentRoot": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/obj/Debug/net9.0/compressed/",
+      "BasePath": "_content/CybersecurityLandingPage",
+      "RelativePath": "assets/index-2430e432#[.{fingerprint=48sxzszk5k}]?.css.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/assets/index-2430e432.css",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "170vy6zbxj",
+      "Integrity": "vTyWbxaclrV9QXcBxPV9e/TCOI3V2cLvOHTnMbt1SXk=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/assets/index-2430e432.css"
+    },
+    {
+      "Identity": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/obj/Debug/net9.0/compressed/w9jl5bd7vj-y4p1k7woe4.gz",
+      "SourceId": "CybersecurityLandingPage",
+      "SourceType": "Discovered",
+      "ContentRoot": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/obj/Debug/net9.0/compressed/",
+      "BasePath": "_content/CybersecurityLandingPage",
+      "RelativePath": "assets/index-19971a1b.js#[.{fingerprint=y4p1k7woe4}]?.map.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/assets/index-19971a1b.js.map",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "n1hks3uegr",
+      "Integrity": "tYQM+7BF5mzurnbphj22nSOCkZW3/gLSoebb11KeiWs=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/assets/index-19971a1b.js.map"
+    },
+    {
+      "Identity": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/2025-Admin-By-Request-Logos-02.png",
+      "SourceId": "CybersecurityLandingPage",
+      "SourceType": "Discovered",
+      "ContentRoot": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/",
+      "BasePath": "_content/CybersecurityLandingPage",
+      "RelativePath": "2025-Admin-By-Request-Logos-02#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "6xix5sc0s8",
+      "Integrity": "CrOikeHBiDAwzeNHRzPaQM4OaIuTRkESZrvtMwD1EIg=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/2025-Admin-By-Request-Logos-02.png"
+    },
+    {
+      "Identity": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/2025-Admin-By-Request-Logos-17.png",
+      "SourceId": "CybersecurityLandingPage",
+      "SourceType": "Discovered",
+      "ContentRoot": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/",
+      "BasePath": "_content/CybersecurityLandingPage",
+      "RelativePath": "2025-Admin-By-Request-Logos-17#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "29a56kqdm5",
+      "Integrity": "2sbC5bn5kEfvxqM6GlFtv1PoUQGfOO1GG+ph3nEuScs=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/2025-Admin-By-Request-Logos-17.png"
+    },
+    {
+      "Identity": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/3.png",
+      "SourceId": "CybersecurityLandingPage",
+      "SourceType": "Discovered",
+      "ContentRoot": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/",
+      "BasePath": "_content/CybersecurityLandingPage",
+      "RelativePath": "3#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "i6v2u0stqw",
+      "Integrity": "phdwtGRnKr6fXU/z3vSZ+RlDCHCVP4FwfSzhnUYrMUY=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/3.png"
+    },
+    {
+      "Identity": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/abr-logo-white.png",
+      "SourceId": "CybersecurityLandingPage",
+      "SourceType": "Discovered",
+      "ContentRoot": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/",
+      "BasePath": "_content/CybersecurityLandingPage",
+      "RelativePath": "abr-logo-white#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "2guggouum6",
+      "Integrity": "Is4Sj3c28HERCm6NbZe9UuhhWwB2OO5at85XIWDGm0s=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/abr-logo-white.png"
+    },
+    {
+      "Identity": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/ABR-Zero-Trust-On-Black-27.png",
+      "SourceId": "CybersecurityLandingPage",
+      "SourceType": "Discovered",
+      "ContentRoot": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/",
+      "BasePath": "_content/CybersecurityLandingPage",
+      "RelativePath": "ABR-Zero-Trust-On-Black-27#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "nhbhq2ls7t",
+      "Integrity": "a0bi0gNmH6cNtAndqux8pTEkmVgkBKnKpVudoI3qUH0=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/ABR-Zero-Trust-On-Black-27.png"
+    },
+    {
+      "Identity": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/apple-touch-icon.png",
+      "SourceId": "CybersecurityLandingPage",
+      "SourceType": "Discovered",
+      "ContentRoot": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/",
+      "BasePath": "_content/CybersecurityLandingPage",
+      "RelativePath": "apple-touch-icon#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "0uwkagagxj",
+      "Integrity": "OA2xwjZs02goTS1cbt31Ckw5SCojD0qOJcuuK0TYE2Y=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/apple-touch-icon.png"
+    },
+    {
+      "Identity": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/assets/index-19971a1b.js",
+      "SourceId": "CybersecurityLandingPage",
+      "SourceType": "Discovered",
+      "ContentRoot": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/",
+      "BasePath": "_content/CybersecurityLandingPage",
+      "RelativePath": "assets/index-19971a1b#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "nto4jvg21z",
+      "Integrity": "q6XenfQIce1T5k5soSZCmN1MpDPUEgnga1AuWUjG/Ck=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/assets/index-19971a1b.js"
+    },
+    {
+      "Identity": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/assets/index-19971a1b.js.map",
+      "SourceId": "CybersecurityLandingPage",
+      "SourceType": "Discovered",
+      "ContentRoot": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/",
+      "BasePath": "_content/CybersecurityLandingPage",
+      "RelativePath": "assets/index-19971a1b.js#[.{fingerprint}]?.map",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "y4p1k7woe4",
+      "Integrity": "frot/48brE2F6rpNzJZr1Eyk8SSlLx4sd3FRKvqzUzw=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/assets/index-19971a1b.js.map"
+    },
+    {
+      "Identity": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/assets/index-2430e432.css",
+      "SourceId": "CybersecurityLandingPage",
+      "SourceType": "Discovered",
+      "ContentRoot": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/",
+      "BasePath": "_content/CybersecurityLandingPage",
+      "RelativePath": "assets/index-2430e432#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "48sxzszk5k",
+      "Integrity": "JDDkMvb7luMxgtW/AbsfPazjzRyOVW0+XjsQTIEFksc=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/assets/index-2430e432.css"
+    },
+    {
+      "Identity": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/assets/index-b36bae81.js",
+      "SourceId": "CybersecurityLandingPage",
+      "SourceType": "Discovered",
+      "ContentRoot": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/",
+      "BasePath": "_content/CybersecurityLandingPage",
+      "RelativePath": "assets/index-b36bae81#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "guri556nwf",
+      "Integrity": "eNZADltgeZ4sEvJau4/zrNMowADJH7p5YilMxmMV47A=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/assets/index-b36bae81.js"
+    },
+    {
+      "Identity": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/assets/index-b36bae81.js.map",
+      "SourceId": "CybersecurityLandingPage",
+      "SourceType": "Discovered",
+      "ContentRoot": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/",
+      "BasePath": "_content/CybersecurityLandingPage",
+      "RelativePath": "assets/index-b36bae81.js#[.{fingerprint}]?.map",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "n9cyqxp8ms",
+      "Integrity": "ZX8N+kxLS6OUX842YOG2XPoDaUYtKPkT4iO05B0zd0g=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/assets/index-b36bae81.js.map"
+    },
+    {
+      "Identity": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/background-image.png",
+      "SourceId": "CybersecurityLandingPage",
+      "SourceType": "Discovered",
+      "ContentRoot": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/",
+      "BasePath": "_content/CybersecurityLandingPage",
+      "RelativePath": "background-image#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "tu8g4xh9fr",
+      "Integrity": "K3eT6p8bpIGfcbJqmse6yYjTN+WCb1BBfBLis6tB+Dc=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/background-image.png"
+    },
+    {
+      "Identity": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/Black Testimonial 3.gif",
+      "SourceId": "CybersecurityLandingPage",
+      "SourceType": "Discovered",
+      "ContentRoot": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/",
+      "BasePath": "_content/CybersecurityLandingPage",
+      "RelativePath": "Black Testimonial 3#[.{fingerprint}]?.gif",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "nxx4m0ogg3",
+      "Integrity": "NSXP6pxVptejwsGxuIfxAkkG7BBvAWO0dtOBHynUE70=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/Black Testimonial 3.gif"
+    },
+    {
+      "Identity": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/Dark-logo.png",
+      "SourceId": "CybersecurityLandingPage",
+      "SourceType": "Discovered",
+      "ContentRoot": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/",
+      "BasePath": "_content/CybersecurityLandingPage",
+      "RelativePath": "Dark-logo#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "1kh4gssdy1",
+      "Integrity": "H86DF073sXy0bsRzI1EkDemHUpxl7l4TMVdW4sJjlqs=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/Dark-logo.png"
+    },
+    {
+      "Identity": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/favicon-128x128.png",
+      "SourceId": "CybersecurityLandingPage",
+      "SourceType": "Discovered",
+      "ContentRoot": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/",
+      "BasePath": "_content/CybersecurityLandingPage",
+      "RelativePath": "favicon-128x128#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "shzhergr08",
+      "Integrity": "8KekqjZz4KknN0jhIWCFu7kg7L1oS3TfNpz9VUk9vdc=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/favicon-128x128.png"
+    },
+    {
+      "Identity": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/favicon-16x16.png",
+      "SourceId": "CybersecurityLandingPage",
+      "SourceType": "Discovered",
+      "ContentRoot": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/",
+      "BasePath": "_content/CybersecurityLandingPage",
+      "RelativePath": "favicon-16x16#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "9ncxq1llyv",
+      "Integrity": "RUwSfG27dX1v4ZNmjOjcHsakHwUYH+op8bfTmy3dSU0=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/favicon-16x16.png"
+    },
+    {
+      "Identity": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/favicon-256x256.png",
+      "SourceId": "CybersecurityLandingPage",
+      "SourceType": "Discovered",
+      "ContentRoot": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/",
+      "BasePath": "_content/CybersecurityLandingPage",
+      "RelativePath": "favicon-256x256#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "n27o7o2bhj",
+      "Integrity": "z+ALE7YJw0Eg1bh4ZvB5WHoebgfoLmVUzyjt+dDuoLk=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/favicon-256x256.png"
+    },
+    {
+      "Identity": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/favicon-32x32.png",
+      "SourceId": "CybersecurityLandingPage",
+      "SourceType": "Discovered",
+      "ContentRoot": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/",
+      "BasePath": "_content/CybersecurityLandingPage",
+      "RelativePath": "favicon-32x32#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "owqnn80349",
+      "Integrity": "CME59oislfbhBihaF9ld0qPYkh9mzHoKcNKtdsUmovc=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/favicon-32x32.png"
+    },
+    {
+      "Identity": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/favicon-48x48.png",
+      "SourceId": "CybersecurityLandingPage",
+      "SourceType": "Discovered",
+      "ContentRoot": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/",
+      "BasePath": "_content/CybersecurityLandingPage",
+      "RelativePath": "favicon-48x48#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "52ip4rdst9",
+      "Integrity": "rcfrmSOM1X00Zq/9+fDxvkGKzHPSUMwN3YeTldokCu8=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/favicon-48x48.png"
+    },
+    {
+      "Identity": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/favicon-64x64.png",
+      "SourceId": "CybersecurityLandingPage",
+      "SourceType": "Discovered",
+      "ContentRoot": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/",
+      "BasePath": "_content/CybersecurityLandingPage",
+      "RelativePath": "favicon-64x64#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "yxu444dhs5",
+      "Integrity": "ppkaMMFYXOt6cAfp2d+QoWo37XlDEP8OMmUxXDfPlLc=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/favicon-64x64.png"
+    },
+    {
+      "Identity": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/index.html",
+      "SourceId": "CybersecurityLandingPage",
+      "SourceType": "Discovered",
+      "ContentRoot": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/",
+      "BasePath": "_content/CybersecurityLandingPage",
+      "RelativePath": "index#[.{fingerprint}]?.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "2kw3l2wsk8",
+      "Integrity": "kkR361MMYT5KhIf0uZWO/xDWcH/NjorsZDQilOvz2rs=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/index.html"
+    },
+    {
+      "Identity": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/site.webmanifest",
+      "SourceId": "CybersecurityLandingPage",
+      "SourceType": "Discovered",
+      "ContentRoot": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/",
+      "BasePath": "_content/CybersecurityLandingPage",
+      "RelativePath": "site#[.{fingerprint}]?.webmanifest",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "58mjm93gcq",
+      "Integrity": "uz5J12hXS06fmrllrMAt9xVVRfPcwAkVx+BBqxiVgBI=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/site.webmanifest"
+    },
+    {
+      "Identity": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/Tick Shadow Cropped.PNG",
+      "SourceId": "CybersecurityLandingPage",
+      "SourceType": "Discovered",
+      "ContentRoot": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/",
+      "BasePath": "_content/CybersecurityLandingPage",
+      "RelativePath": "Tick Shadow Cropped#[.{fingerprint}]?.PNG",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "4yso5cw6vy",
+      "Integrity": "jP2vA7FITUEXVRn/KStgcxtBxytwACKKjX+iH6u4s70=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/Tick Shadow Cropped.PNG"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "2025-Admin-By-Request-Logos-02.6xix5sc0s8.png",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/2025-Admin-By-Request-Logos-02.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "15242"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"CrOikeHBiDAwzeNHRzPaQM4OaIuTRkESZrvtMwD1EIg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "6xix5sc0s8"
+        },
+        {
+          "Name": "label",
+          "Value": "2025-Admin-By-Request-Logos-02.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-CrOikeHBiDAwzeNHRzPaQM4OaIuTRkESZrvtMwD1EIg="
+        }
+      ]
+    },
+    {
+      "Route": "2025-Admin-By-Request-Logos-02.png",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/2025-Admin-By-Request-Logos-02.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "15242"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"CrOikeHBiDAwzeNHRzPaQM4OaIuTRkESZrvtMwD1EIg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-CrOikeHBiDAwzeNHRzPaQM4OaIuTRkESZrvtMwD1EIg="
+        }
+      ]
+    },
+    {
+      "Route": "2025-Admin-By-Request-Logos-17.29a56kqdm5.png",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/2025-Admin-By-Request-Logos-17.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "12613"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"2sbC5bn5kEfvxqM6GlFtv1PoUQGfOO1GG+ph3nEuScs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "29a56kqdm5"
+        },
+        {
+          "Name": "label",
+          "Value": "2025-Admin-By-Request-Logos-17.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-2sbC5bn5kEfvxqM6GlFtv1PoUQGfOO1GG+ph3nEuScs="
+        }
+      ]
+    },
+    {
+      "Route": "2025-Admin-By-Request-Logos-17.png",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/2025-Admin-By-Request-Logos-17.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "12613"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"2sbC5bn5kEfvxqM6GlFtv1PoUQGfOO1GG+ph3nEuScs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-2sbC5bn5kEfvxqM6GlFtv1PoUQGfOO1GG+ph3nEuScs="
+        }
+      ]
+    },
+    {
+      "Route": "3.i6v2u0stqw.png",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/3.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "484988"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"phdwtGRnKr6fXU/z3vSZ+RlDCHCVP4FwfSzhnUYrMUY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "i6v2u0stqw"
+        },
+        {
+          "Name": "label",
+          "Value": "3.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-phdwtGRnKr6fXU/z3vSZ+RlDCHCVP4FwfSzhnUYrMUY="
+        }
+      ]
+    },
+    {
+      "Route": "3.png",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/3.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "484988"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"phdwtGRnKr6fXU/z3vSZ+RlDCHCVP4FwfSzhnUYrMUY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-phdwtGRnKr6fXU/z3vSZ+RlDCHCVP4FwfSzhnUYrMUY="
+        }
+      ]
+    },
+    {
+      "Route": "abr-logo-white.2guggouum6.png",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/abr-logo-white.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "16120"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Is4Sj3c28HERCm6NbZe9UuhhWwB2OO5at85XIWDGm0s=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "2guggouum6"
+        },
+        {
+          "Name": "label",
+          "Value": "abr-logo-white.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Is4Sj3c28HERCm6NbZe9UuhhWwB2OO5at85XIWDGm0s="
+        }
+      ]
+    },
+    {
+      "Route": "abr-logo-white.png",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/abr-logo-white.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "16120"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Is4Sj3c28HERCm6NbZe9UuhhWwB2OO5at85XIWDGm0s=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Is4Sj3c28HERCm6NbZe9UuhhWwB2OO5at85XIWDGm0s="
+        }
+      ]
+    },
+    {
+      "Route": "ABR-Zero-Trust-On-Black-27.nhbhq2ls7t.png",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/ABR-Zero-Trust-On-Black-27.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "79924"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"a0bi0gNmH6cNtAndqux8pTEkmVgkBKnKpVudoI3qUH0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "nhbhq2ls7t"
+        },
+        {
+          "Name": "label",
+          "Value": "ABR-Zero-Trust-On-Black-27.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-a0bi0gNmH6cNtAndqux8pTEkmVgkBKnKpVudoI3qUH0="
+        }
+      ]
+    },
+    {
+      "Route": "ABR-Zero-Trust-On-Black-27.png",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/ABR-Zero-Trust-On-Black-27.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "79924"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"a0bi0gNmH6cNtAndqux8pTEkmVgkBKnKpVudoI3qUH0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-a0bi0gNmH6cNtAndqux8pTEkmVgkBKnKpVudoI3qUH0="
+        }
+      ]
+    },
+    {
+      "Route": "apple-touch-icon.0uwkagagxj.png",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/apple-touch-icon.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "28156"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"OA2xwjZs02goTS1cbt31Ckw5SCojD0qOJcuuK0TYE2Y=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "0uwkagagxj"
+        },
+        {
+          "Name": "label",
+          "Value": "apple-touch-icon.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-OA2xwjZs02goTS1cbt31Ckw5SCojD0qOJcuuK0TYE2Y="
+        }
+      ]
+    },
+    {
+      "Route": "apple-touch-icon.png",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/apple-touch-icon.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "28156"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"OA2xwjZs02goTS1cbt31Ckw5SCojD0qOJcuuK0TYE2Y=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-OA2xwjZs02goTS1cbt31Ckw5SCojD0qOJcuuK0TYE2Y="
+        }
+      ]
+    },
+    {
+      "Route": "assets/index-19971a1b.js",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/obj/Debug/net9.0/compressed/egumbv5d7a-nto4jvg21z.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000005505395"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "181639"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"D7u3glXp1HiXICzrgZitAqVAl1ziYSgkx97IvFF5F2A=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"q6XenfQIce1T5k5soSZCmN1MpDPUEgnga1AuWUjG/Ck=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-q6XenfQIce1T5k5soSZCmN1MpDPUEgnga1AuWUjG/Ck="
+        }
+      ]
+    },
+    {
+      "Route": "assets/index-19971a1b.js",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/assets/index-19971a1b.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "544980"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"q6XenfQIce1T5k5soSZCmN1MpDPUEgnga1AuWUjG/Ck=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-q6XenfQIce1T5k5soSZCmN1MpDPUEgnga1AuWUjG/Ck="
+        }
+      ]
+    },
+    {
+      "Route": "assets/index-19971a1b.js.gz",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/obj/Debug/net9.0/compressed/egumbv5d7a-nto4jvg21z.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "181639"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"D7u3glXp1HiXICzrgZitAqVAl1ziYSgkx97IvFF5F2A=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-D7u3glXp1HiXICzrgZitAqVAl1ziYSgkx97IvFF5F2A="
+        }
+      ]
+    },
+    {
+      "Route": "assets/index-19971a1b.js.map",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/obj/Debug/net9.0/compressed/w9jl5bd7vj-y4p1k7woe4.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000001647965"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "606808"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"tYQM+7BF5mzurnbphj22nSOCkZW3/gLSoebb11KeiWs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"frot/48brE2F6rpNzJZr1Eyk8SSlLx4sd3FRKvqzUzw=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-frot/48brE2F6rpNzJZr1Eyk8SSlLx4sd3FRKvqzUzw="
+        }
+      ]
+    },
+    {
+      "Route": "assets/index-19971a1b.js.map",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/assets/index-19971a1b.js.map",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2421559"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"frot/48brE2F6rpNzJZr1Eyk8SSlLx4sd3FRKvqzUzw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-frot/48brE2F6rpNzJZr1Eyk8SSlLx4sd3FRKvqzUzw="
+        }
+      ]
+    },
+    {
+      "Route": "assets/index-19971a1b.js.map.gz",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/obj/Debug/net9.0/compressed/w9jl5bd7vj-y4p1k7woe4.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "606808"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"tYQM+7BF5mzurnbphj22nSOCkZW3/gLSoebb11KeiWs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-tYQM+7BF5mzurnbphj22nSOCkZW3/gLSoebb11KeiWs="
+        }
+      ]
+    },
+    {
+      "Route": "assets/index-19971a1b.js.y4p1k7woe4.map",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/obj/Debug/net9.0/compressed/w9jl5bd7vj-y4p1k7woe4.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000001647965"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "606808"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"tYQM+7BF5mzurnbphj22nSOCkZW3/gLSoebb11KeiWs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"frot/48brE2F6rpNzJZr1Eyk8SSlLx4sd3FRKvqzUzw=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "y4p1k7woe4"
+        },
+        {
+          "Name": "label",
+          "Value": "assets/index-19971a1b.js.map"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-frot/48brE2F6rpNzJZr1Eyk8SSlLx4sd3FRKvqzUzw="
+        }
+      ]
+    },
+    {
+      "Route": "assets/index-19971a1b.js.y4p1k7woe4.map",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/assets/index-19971a1b.js.map",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2421559"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"frot/48brE2F6rpNzJZr1Eyk8SSlLx4sd3FRKvqzUzw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "y4p1k7woe4"
+        },
+        {
+          "Name": "label",
+          "Value": "assets/index-19971a1b.js.map"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-frot/48brE2F6rpNzJZr1Eyk8SSlLx4sd3FRKvqzUzw="
+        }
+      ]
+    },
+    {
+      "Route": "assets/index-19971a1b.js.y4p1k7woe4.map.gz",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/obj/Debug/net9.0/compressed/w9jl5bd7vj-y4p1k7woe4.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "606808"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"tYQM+7BF5mzurnbphj22nSOCkZW3/gLSoebb11KeiWs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "y4p1k7woe4"
+        },
+        {
+          "Name": "label",
+          "Value": "assets/index-19971a1b.js.map.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-tYQM+7BF5mzurnbphj22nSOCkZW3/gLSoebb11KeiWs="
+        }
+      ]
+    },
+    {
+      "Route": "assets/index-19971a1b.nto4jvg21z.js",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/obj/Debug/net9.0/compressed/egumbv5d7a-nto4jvg21z.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000005505395"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "181639"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"D7u3glXp1HiXICzrgZitAqVAl1ziYSgkx97IvFF5F2A=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"q6XenfQIce1T5k5soSZCmN1MpDPUEgnga1AuWUjG/Ck=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "nto4jvg21z"
+        },
+        {
+          "Name": "label",
+          "Value": "assets/index-19971a1b.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-q6XenfQIce1T5k5soSZCmN1MpDPUEgnga1AuWUjG/Ck="
+        }
+      ]
+    },
+    {
+      "Route": "assets/index-19971a1b.nto4jvg21z.js",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/assets/index-19971a1b.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "544980"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"q6XenfQIce1T5k5soSZCmN1MpDPUEgnga1AuWUjG/Ck=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "nto4jvg21z"
+        },
+        {
+          "Name": "label",
+          "Value": "assets/index-19971a1b.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-q6XenfQIce1T5k5soSZCmN1MpDPUEgnga1AuWUjG/Ck="
+        }
+      ]
+    },
+    {
+      "Route": "assets/index-19971a1b.nto4jvg21z.js.gz",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/obj/Debug/net9.0/compressed/egumbv5d7a-nto4jvg21z.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "181639"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"D7u3glXp1HiXICzrgZitAqVAl1ziYSgkx97IvFF5F2A=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "nto4jvg21z"
+        },
+        {
+          "Name": "label",
+          "Value": "assets/index-19971a1b.js.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-D7u3glXp1HiXICzrgZitAqVAl1ziYSgkx97IvFF5F2A="
+        }
+      ]
+    },
+    {
+      "Route": "assets/index-2430e432.48sxzszk5k.css",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/obj/Debug/net9.0/compressed/ua9wqkkm70-48sxzszk5k.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000144654998"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "6912"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"vTyWbxaclrV9QXcBxPV9e/TCOI3V2cLvOHTnMbt1SXk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"JDDkMvb7luMxgtW/AbsfPazjzRyOVW0+XjsQTIEFksc=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "48sxzszk5k"
+        },
+        {
+          "Name": "label",
+          "Value": "assets/index-2430e432.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-JDDkMvb7luMxgtW/AbsfPazjzRyOVW0+XjsQTIEFksc="
+        }
+      ]
+    },
+    {
+      "Route": "assets/index-2430e432.48sxzszk5k.css",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/assets/index-2430e432.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "33678"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"JDDkMvb7luMxgtW/AbsfPazjzRyOVW0+XjsQTIEFksc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "48sxzszk5k"
+        },
+        {
+          "Name": "label",
+          "Value": "assets/index-2430e432.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-JDDkMvb7luMxgtW/AbsfPazjzRyOVW0+XjsQTIEFksc="
+        }
+      ]
+    },
+    {
+      "Route": "assets/index-2430e432.48sxzszk5k.css.gz",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/obj/Debug/net9.0/compressed/ua9wqkkm70-48sxzszk5k.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "6912"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"vTyWbxaclrV9QXcBxPV9e/TCOI3V2cLvOHTnMbt1SXk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "48sxzszk5k"
+        },
+        {
+          "Name": "label",
+          "Value": "assets/index-2430e432.css.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-vTyWbxaclrV9QXcBxPV9e/TCOI3V2cLvOHTnMbt1SXk="
+        }
+      ]
+    },
+    {
+      "Route": "assets/index-2430e432.css",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/obj/Debug/net9.0/compressed/ua9wqkkm70-48sxzszk5k.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000144654998"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "6912"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"vTyWbxaclrV9QXcBxPV9e/TCOI3V2cLvOHTnMbt1SXk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"JDDkMvb7luMxgtW/AbsfPazjzRyOVW0+XjsQTIEFksc=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-JDDkMvb7luMxgtW/AbsfPazjzRyOVW0+XjsQTIEFksc="
+        }
+      ]
+    },
+    {
+      "Route": "assets/index-2430e432.css",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/assets/index-2430e432.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "33678"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"JDDkMvb7luMxgtW/AbsfPazjzRyOVW0+XjsQTIEFksc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-JDDkMvb7luMxgtW/AbsfPazjzRyOVW0+XjsQTIEFksc="
+        }
+      ]
+    },
+    {
+      "Route": "assets/index-2430e432.css.gz",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/obj/Debug/net9.0/compressed/ua9wqkkm70-48sxzszk5k.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "6912"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"vTyWbxaclrV9QXcBxPV9e/TCOI3V2cLvOHTnMbt1SXk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-vTyWbxaclrV9QXcBxPV9e/TCOI3V2cLvOHTnMbt1SXk="
+        }
+      ]
+    },
+    {
+      "Route": "assets/index-b36bae81.guri556nwf.js",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/obj/Debug/net9.0/compressed/bkmpmymx0v-guri556nwf.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000005505456"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "181637"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"JwHQwV4RpYbwcyDfCzhZd8qdC3Vz+epJj43zAA1Rak0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:04:40 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"eNZADltgeZ4sEvJau4/zrNMowADJH7p5YilMxmMV47A=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "guri556nwf"
+        },
+        {
+          "Name": "label",
+          "Value": "assets/index-b36bae81.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-eNZADltgeZ4sEvJau4/zrNMowADJH7p5YilMxmMV47A="
+        }
+      ]
+    },
+    {
+      "Route": "assets/index-b36bae81.guri556nwf.js",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/assets/index-b36bae81.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "544970"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"eNZADltgeZ4sEvJau4/zrNMowADJH7p5YilMxmMV47A=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:04:40 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "guri556nwf"
+        },
+        {
+          "Name": "label",
+          "Value": "assets/index-b36bae81.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-eNZADltgeZ4sEvJau4/zrNMowADJH7p5YilMxmMV47A="
+        }
+      ]
+    },
+    {
+      "Route": "assets/index-b36bae81.guri556nwf.js.gz",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/obj/Debug/net9.0/compressed/bkmpmymx0v-guri556nwf.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "181637"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"JwHQwV4RpYbwcyDfCzhZd8qdC3Vz+epJj43zAA1Rak0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:04:40 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "guri556nwf"
+        },
+        {
+          "Name": "label",
+          "Value": "assets/index-b36bae81.js.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-JwHQwV4RpYbwcyDfCzhZd8qdC3Vz+epJj43zAA1Rak0="
+        }
+      ]
+    },
+    {
+      "Route": "assets/index-b36bae81.js",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/obj/Debug/net9.0/compressed/bkmpmymx0v-guri556nwf.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000005505456"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "181637"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"JwHQwV4RpYbwcyDfCzhZd8qdC3Vz+epJj43zAA1Rak0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:04:40 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"eNZADltgeZ4sEvJau4/zrNMowADJH7p5YilMxmMV47A=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-eNZADltgeZ4sEvJau4/zrNMowADJH7p5YilMxmMV47A="
+        }
+      ]
+    },
+    {
+      "Route": "assets/index-b36bae81.js",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/assets/index-b36bae81.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "544970"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"eNZADltgeZ4sEvJau4/zrNMowADJH7p5YilMxmMV47A=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:04:40 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-eNZADltgeZ4sEvJau4/zrNMowADJH7p5YilMxmMV47A="
+        }
+      ]
+    },
+    {
+      "Route": "assets/index-b36bae81.js.gz",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/obj/Debug/net9.0/compressed/bkmpmymx0v-guri556nwf.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "181637"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"JwHQwV4RpYbwcyDfCzhZd8qdC3Vz+epJj43zAA1Rak0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:04:40 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-JwHQwV4RpYbwcyDfCzhZd8qdC3Vz+epJj43zAA1Rak0="
+        }
+      ]
+    },
+    {
+      "Route": "assets/index-b36bae81.js.map",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/obj/Debug/net9.0/compressed/ac9frg66h0-n9cyqxp8ms.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000001647973"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "606805"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ksw6vW8zB1fTqUZj8dAM2VBZnXikTCAWIVtnIY93YDQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:04:40 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"ZX8N+kxLS6OUX842YOG2XPoDaUYtKPkT4iO05B0zd0g=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-ZX8N+kxLS6OUX842YOG2XPoDaUYtKPkT4iO05B0zd0g="
+        }
+      ]
+    },
+    {
+      "Route": "assets/index-b36bae81.js.map",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/assets/index-b36bae81.js.map",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2421543"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ZX8N+kxLS6OUX842YOG2XPoDaUYtKPkT4iO05B0zd0g=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:04:40 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-ZX8N+kxLS6OUX842YOG2XPoDaUYtKPkT4iO05B0zd0g="
+        }
+      ]
+    },
+    {
+      "Route": "assets/index-b36bae81.js.map.gz",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/obj/Debug/net9.0/compressed/ac9frg66h0-n9cyqxp8ms.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "606805"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ksw6vW8zB1fTqUZj8dAM2VBZnXikTCAWIVtnIY93YDQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:04:40 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-ksw6vW8zB1fTqUZj8dAM2VBZnXikTCAWIVtnIY93YDQ="
+        }
+      ]
+    },
+    {
+      "Route": "assets/index-b36bae81.js.n9cyqxp8ms.map",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/obj/Debug/net9.0/compressed/ac9frg66h0-n9cyqxp8ms.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000001647973"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "606805"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ksw6vW8zB1fTqUZj8dAM2VBZnXikTCAWIVtnIY93YDQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:04:40 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"ZX8N+kxLS6OUX842YOG2XPoDaUYtKPkT4iO05B0zd0g=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "n9cyqxp8ms"
+        },
+        {
+          "Name": "label",
+          "Value": "assets/index-b36bae81.js.map"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-ZX8N+kxLS6OUX842YOG2XPoDaUYtKPkT4iO05B0zd0g="
+        }
+      ]
+    },
+    {
+      "Route": "assets/index-b36bae81.js.n9cyqxp8ms.map",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/assets/index-b36bae81.js.map",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2421543"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ZX8N+kxLS6OUX842YOG2XPoDaUYtKPkT4iO05B0zd0g=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:04:40 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "n9cyqxp8ms"
+        },
+        {
+          "Name": "label",
+          "Value": "assets/index-b36bae81.js.map"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-ZX8N+kxLS6OUX842YOG2XPoDaUYtKPkT4iO05B0zd0g="
+        }
+      ]
+    },
+    {
+      "Route": "assets/index-b36bae81.js.n9cyqxp8ms.map.gz",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/obj/Debug/net9.0/compressed/ac9frg66h0-n9cyqxp8ms.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "606805"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ksw6vW8zB1fTqUZj8dAM2VBZnXikTCAWIVtnIY93YDQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:04:40 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "n9cyqxp8ms"
+        },
+        {
+          "Name": "label",
+          "Value": "assets/index-b36bae81.js.map.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-ksw6vW8zB1fTqUZj8dAM2VBZnXikTCAWIVtnIY93YDQ="
+        }
+      ]
+    },
+    {
+      "Route": "background-image.png",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/background-image.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "5408576"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"K3eT6p8bpIGfcbJqmse6yYjTN+WCb1BBfBLis6tB+Dc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-K3eT6p8bpIGfcbJqmse6yYjTN+WCb1BBfBLis6tB+Dc="
+        }
+      ]
+    },
+    {
+      "Route": "background-image.tu8g4xh9fr.png",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/background-image.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "5408576"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"K3eT6p8bpIGfcbJqmse6yYjTN+WCb1BBfBLis6tB+Dc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "tu8g4xh9fr"
+        },
+        {
+          "Name": "label",
+          "Value": "background-image.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-K3eT6p8bpIGfcbJqmse6yYjTN+WCb1BBfBLis6tB+Dc="
+        }
+      ]
+    },
+    {
+      "Route": "Black Testimonial 3.gif",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/Black Testimonial 3.gif",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "4165717"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/gif"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"NSXP6pxVptejwsGxuIfxAkkG7BBvAWO0dtOBHynUE70=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-NSXP6pxVptejwsGxuIfxAkkG7BBvAWO0dtOBHynUE70="
+        }
+      ]
+    },
+    {
+      "Route": "Black Testimonial 3.nxx4m0ogg3.gif",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/Black Testimonial 3.gif",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "4165717"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/gif"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"NSXP6pxVptejwsGxuIfxAkkG7BBvAWO0dtOBHynUE70=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "nxx4m0ogg3"
+        },
+        {
+          "Name": "label",
+          "Value": "Black Testimonial 3.gif"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-NSXP6pxVptejwsGxuIfxAkkG7BBvAWO0dtOBHynUE70="
+        }
+      ]
+    },
+    {
+      "Route": "Dark-logo.1kh4gssdy1.png",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/Dark-logo.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "25154"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"H86DF073sXy0bsRzI1EkDemHUpxl7l4TMVdW4sJjlqs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "1kh4gssdy1"
+        },
+        {
+          "Name": "label",
+          "Value": "Dark-logo.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-H86DF073sXy0bsRzI1EkDemHUpxl7l4TMVdW4sJjlqs="
+        }
+      ]
+    },
+    {
+      "Route": "Dark-logo.png",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/Dark-logo.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "25154"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"H86DF073sXy0bsRzI1EkDemHUpxl7l4TMVdW4sJjlqs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-H86DF073sXy0bsRzI1EkDemHUpxl7l4TMVdW4sJjlqs="
+        }
+      ]
+    },
+    {
+      "Route": "favicon-128x128.png",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/favicon-128x128.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "15954"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"8KekqjZz4KknN0jhIWCFu7kg7L1oS3TfNpz9VUk9vdc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-8KekqjZz4KknN0jhIWCFu7kg7L1oS3TfNpz9VUk9vdc="
+        }
+      ]
+    },
+    {
+      "Route": "favicon-128x128.shzhergr08.png",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/favicon-128x128.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "15954"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"8KekqjZz4KknN0jhIWCFu7kg7L1oS3TfNpz9VUk9vdc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "shzhergr08"
+        },
+        {
+          "Name": "label",
+          "Value": "favicon-128x128.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-8KekqjZz4KknN0jhIWCFu7kg7L1oS3TfNpz9VUk9vdc="
+        }
+      ]
+    },
+    {
+      "Route": "favicon-16x16.9ncxq1llyv.png",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/favicon-16x16.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "836"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"RUwSfG27dX1v4ZNmjOjcHsakHwUYH+op8bfTmy3dSU0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "9ncxq1llyv"
+        },
+        {
+          "Name": "label",
+          "Value": "favicon-16x16.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-RUwSfG27dX1v4ZNmjOjcHsakHwUYH+op8bfTmy3dSU0="
+        }
+      ]
+    },
+    {
+      "Route": "favicon-16x16.png",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/favicon-16x16.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "836"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"RUwSfG27dX1v4ZNmjOjcHsakHwUYH+op8bfTmy3dSU0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-RUwSfG27dX1v4ZNmjOjcHsakHwUYH+op8bfTmy3dSU0="
+        }
+      ]
+    },
+    {
+      "Route": "favicon-256x256.n27o7o2bhj.png",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/favicon-256x256.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "49311"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"z+ALE7YJw0Eg1bh4ZvB5WHoebgfoLmVUzyjt+dDuoLk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "n27o7o2bhj"
+        },
+        {
+          "Name": "label",
+          "Value": "favicon-256x256.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-z+ALE7YJw0Eg1bh4ZvB5WHoebgfoLmVUzyjt+dDuoLk="
+        }
+      ]
+    },
+    {
+      "Route": "favicon-256x256.png",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/favicon-256x256.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "49311"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"z+ALE7YJw0Eg1bh4ZvB5WHoebgfoLmVUzyjt+dDuoLk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-z+ALE7YJw0Eg1bh4ZvB5WHoebgfoLmVUzyjt+dDuoLk="
+        }
+      ]
+    },
+    {
+      "Route": "favicon-32x32.owqnn80349.png",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/favicon-32x32.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2296"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"CME59oislfbhBihaF9ld0qPYkh9mzHoKcNKtdsUmovc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "owqnn80349"
+        },
+        {
+          "Name": "label",
+          "Value": "favicon-32x32.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-CME59oislfbhBihaF9ld0qPYkh9mzHoKcNKtdsUmovc="
+        }
+      ]
+    },
+    {
+      "Route": "favicon-32x32.png",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/favicon-32x32.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2296"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"CME59oislfbhBihaF9ld0qPYkh9mzHoKcNKtdsUmovc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-CME59oislfbhBihaF9ld0qPYkh9mzHoKcNKtdsUmovc="
+        }
+      ]
+    },
+    {
+      "Route": "favicon-48x48.52ip4rdst9.png",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/favicon-48x48.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "4008"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"rcfrmSOM1X00Zq/9+fDxvkGKzHPSUMwN3YeTldokCu8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "52ip4rdst9"
+        },
+        {
+          "Name": "label",
+          "Value": "favicon-48x48.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-rcfrmSOM1X00Zq/9+fDxvkGKzHPSUMwN3YeTldokCu8="
+        }
+      ]
+    },
+    {
+      "Route": "favicon-48x48.png",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/favicon-48x48.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "4008"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"rcfrmSOM1X00Zq/9+fDxvkGKzHPSUMwN3YeTldokCu8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-rcfrmSOM1X00Zq/9+fDxvkGKzHPSUMwN3YeTldokCu8="
+        }
+      ]
+    },
+    {
+      "Route": "favicon-64x64.png",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/favicon-64x64.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "5862"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ppkaMMFYXOt6cAfp2d+QoWo37XlDEP8OMmUxXDfPlLc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-ppkaMMFYXOt6cAfp2d+QoWo37XlDEP8OMmUxXDfPlLc="
+        }
+      ]
+    },
+    {
+      "Route": "favicon-64x64.yxu444dhs5.png",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/favicon-64x64.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "5862"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ppkaMMFYXOt6cAfp2d+QoWo37XlDEP8OMmUxXDfPlLc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "yxu444dhs5"
+        },
+        {
+          "Name": "label",
+          "Value": "favicon-64x64.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-ppkaMMFYXOt6cAfp2d+QoWo37XlDEP8OMmUxXDfPlLc="
+        }
+      ]
+    },
+    {
+      "Route": "index.2kw3l2wsk8.html",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/obj/Debug/net9.0/compressed/fla2n1knet-2kw3l2wsk8.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.001808318264"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "552"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"PmKVR1KCplZS2FxWBIJ5QHFyYE0IgCCvpM4Wk2brj4w=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"kkR361MMYT5KhIf0uZWO/xDWcH/NjorsZDQilOvz2rs=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "2kw3l2wsk8"
+        },
+        {
+          "Name": "label",
+          "Value": "index.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-kkR361MMYT5KhIf0uZWO/xDWcH/NjorsZDQilOvz2rs="
+        }
+      ]
+    },
+    {
+      "Route": "index.2kw3l2wsk8.html",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1210"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"kkR361MMYT5KhIf0uZWO/xDWcH/NjorsZDQilOvz2rs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "2kw3l2wsk8"
+        },
+        {
+          "Name": "label",
+          "Value": "index.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-kkR361MMYT5KhIf0uZWO/xDWcH/NjorsZDQilOvz2rs="
+        }
+      ]
+    },
+    {
+      "Route": "index.2kw3l2wsk8.html.gz",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/obj/Debug/net9.0/compressed/fla2n1knet-2kw3l2wsk8.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "552"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"PmKVR1KCplZS2FxWBIJ5QHFyYE0IgCCvpM4Wk2brj4w=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "2kw3l2wsk8"
+        },
+        {
+          "Name": "label",
+          "Value": "index.html.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-PmKVR1KCplZS2FxWBIJ5QHFyYE0IgCCvpM4Wk2brj4w="
+        }
+      ]
+    },
+    {
+      "Route": "index.html",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/obj/Debug/net9.0/compressed/fla2n1knet-2kw3l2wsk8.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.001808318264"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "552"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"PmKVR1KCplZS2FxWBIJ5QHFyYE0IgCCvpM4Wk2brj4w=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"kkR361MMYT5KhIf0uZWO/xDWcH/NjorsZDQilOvz2rs=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-kkR361MMYT5KhIf0uZWO/xDWcH/NjorsZDQilOvz2rs="
+        }
+      ]
+    },
+    {
+      "Route": "index.html",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1210"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"kkR361MMYT5KhIf0uZWO/xDWcH/NjorsZDQilOvz2rs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-kkR361MMYT5KhIf0uZWO/xDWcH/NjorsZDQilOvz2rs="
+        }
+      ]
+    },
+    {
+      "Route": "index.html.gz",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/obj/Debug/net9.0/compressed/fla2n1knet-2kw3l2wsk8.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "552"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"PmKVR1KCplZS2FxWBIJ5QHFyYE0IgCCvpM4Wk2brj4w=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-PmKVR1KCplZS2FxWBIJ5QHFyYE0IgCCvpM4Wk2brj4w="
+        }
+      ]
+    },
+    {
+      "Route": "site.58mjm93gcq.webmanifest",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/obj/Debug/net9.0/compressed/p3op0sw9u4-58mjm93gcq.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.004424778761"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "225"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"aEgsJDSmZL9bIIz0RsNVr+Fp09bIz8DNtaXSZRzXPlY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/manifest+json"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"uz5J12hXS06fmrllrMAt9xVVRfPcwAkVx+BBqxiVgBI=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "58mjm93gcq"
+        },
+        {
+          "Name": "label",
+          "Value": "site.webmanifest"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-uz5J12hXS06fmrllrMAt9xVVRfPcwAkVx+BBqxiVgBI="
+        }
+      ]
+    },
+    {
+      "Route": "site.58mjm93gcq.webmanifest",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/site.webmanifest",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "475"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/manifest+json"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"uz5J12hXS06fmrllrMAt9xVVRfPcwAkVx+BBqxiVgBI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "58mjm93gcq"
+        },
+        {
+          "Name": "label",
+          "Value": "site.webmanifest"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-uz5J12hXS06fmrllrMAt9xVVRfPcwAkVx+BBqxiVgBI="
+        }
+      ]
+    },
+    {
+      "Route": "site.58mjm93gcq.webmanifest.gz",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/obj/Debug/net9.0/compressed/p3op0sw9u4-58mjm93gcq.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "225"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/manifest+json"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"aEgsJDSmZL9bIIz0RsNVr+Fp09bIz8DNtaXSZRzXPlY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "58mjm93gcq"
+        },
+        {
+          "Name": "label",
+          "Value": "site.webmanifest.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-aEgsJDSmZL9bIIz0RsNVr+Fp09bIz8DNtaXSZRzXPlY="
+        }
+      ]
+    },
+    {
+      "Route": "site.webmanifest",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/obj/Debug/net9.0/compressed/p3op0sw9u4-58mjm93gcq.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.004424778761"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "225"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"aEgsJDSmZL9bIIz0RsNVr+Fp09bIz8DNtaXSZRzXPlY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/manifest+json"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"uz5J12hXS06fmrllrMAt9xVVRfPcwAkVx+BBqxiVgBI=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-uz5J12hXS06fmrllrMAt9xVVRfPcwAkVx+BBqxiVgBI="
+        }
+      ]
+    },
+    {
+      "Route": "site.webmanifest",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/site.webmanifest",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "475"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/manifest+json"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"uz5J12hXS06fmrllrMAt9xVVRfPcwAkVx+BBqxiVgBI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-uz5J12hXS06fmrllrMAt9xVVRfPcwAkVx+BBqxiVgBI="
+        }
+      ]
+    },
+    {
+      "Route": "site.webmanifest.gz",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/obj/Debug/net9.0/compressed/p3op0sw9u4-58mjm93gcq.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "225"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/manifest+json"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"aEgsJDSmZL9bIIz0RsNVr+Fp09bIz8DNtaXSZRzXPlY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-aEgsJDSmZL9bIIz0RsNVr+Fp09bIz8DNtaXSZRzXPlY="
+        }
+      ]
+    },
+    {
+      "Route": "Tick Shadow Cropped.4yso5cw6vy.PNG",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/Tick Shadow Cropped.PNG",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "226992"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"jP2vA7FITUEXVRn/KStgcxtBxytwACKKjX+iH6u4s70=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "4yso5cw6vy"
+        },
+        {
+          "Name": "label",
+          "Value": "Tick Shadow Cropped.PNG"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-jP2vA7FITUEXVRn/KStgcxtBxytwACKKjX+iH6u4s70="
+        }
+      ]
+    },
+    {
+      "Route": "Tick Shadow Cropped.PNG",
+      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/Tick Shadow Cropped.PNG",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "226992"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"jP2vA7FITUEXVRn/KStgcxtBxytwACKKjX+iH6u4s70=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-jP2vA7FITUEXVRn/KStgcxtBxytwACKKjX+iH6u4s70="
+        }
+      ]
+    }
+  ]
+}
