@@ -161,7 +161,7 @@ Update `appsettings.json` or `appsettings.Development.json`:
 ```json
 {
   "Mailchimp": {
-    "ApiKey": "***REMOVED***",
+    "ApiKey": "YOUR_MAILCHIMP_API_KEY",
     "ListId": "YOUR_ACTUAL_MAILCHIMP_LIST_ID",  // ← Replace this!
     "DataCenter": "us3"
   }
@@ -248,7 +248,7 @@ dotnet publish -c Release -o ./publish
   -ResourceGroupName "cybersecurity-rg" `
   -Location "eastus" `
   -AppServiceName "your-app-name" `
-  -MailchimpApiKey "***REMOVED***" `
+  -MailchimpApiKey "YOUR_MAILCHIMP_API_KEY" `
   -MailchimpListId "YOUR_ACTUAL_LIST_ID"
 ```
 

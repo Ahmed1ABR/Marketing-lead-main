@@ -52,7 +52,7 @@ dotnet run --urls "http://localhost:5000"
   -ResourceGroupName "my-rg" \
   -Location "eastus" \
   -AppServiceName "my-app" \
-  -MailchimpApiKey "***REMOVED***" \
+  -MailchimpApiKey "YOUR_MAILCHIMP_API_KEY" \
   -MailchimpListId "YOUR_LIST_ID"
 ```
 

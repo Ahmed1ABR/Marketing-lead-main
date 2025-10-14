@@ -22,7 +22,7 @@ Edit this file: `dotnet-version/appsettings.json`
 ```json
 {
   "Mailchimp": {
-    "ApiKey": "***REMOVED***",
+    "ApiKey": "YOUR_MAILCHIMP_API_KEY",
     "ListId": "PASTE_YOUR_LIST_ID_HERE",  // ← Replace this!
     "DataCenter": "us3"
   }
@@ -51,7 +51,7 @@ Fill out and submit any form - it should work! ✅
   -ResourceGroupName "my-cybersecurity-rg" `
   -Location "eastus" `
   -AppServiceName "my-app-name" `
-  -MailchimpApiKey "***REMOVED***" `
+  -MailchimpApiKey "YOUR_MAILCHIMP_API_KEY" `
   -MailchimpListId "YOUR_LIST_ID"
 ```
 

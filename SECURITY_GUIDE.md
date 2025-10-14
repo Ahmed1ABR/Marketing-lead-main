@@ -133,8 +133,8 @@ If you've already committed secrets, you need to remove them from history:
 brew install bfg
 
 # 2. Create a file with secrets to remove
-echo "***REMOVED***" > secrets.txt
-echo "***REMOVED***" >> secrets.txt
+echo "your-old-api-key-here" > secrets.txt
+echo "your-old-password-here" >> secrets.txt
 
 # 3. Clean the repository
 bfg --replace-text secrets.txt
@@ -222,8 +222,8 @@ az keyvault secret set \
 # Check for common secret patterns
 git grep -E "(apikey|api_key|password|secret|token)" -- '*.json' '*.js' '*.ts'
 
-# Check git history
-git log -p -S "d078b0f6204e36780a1180a3187a6bc0" --all
+# Check git history  
+git log -p -S "your-api-key-pattern" --all
 
 # Use automated tools
 npm install -g secretlint

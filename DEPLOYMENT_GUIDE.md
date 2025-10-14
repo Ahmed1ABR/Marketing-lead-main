@@ -96,11 +96,11 @@ az webapp deployment source config-zip \
 2. Click: **+ New application setting**
 3. Add these settings:
 
-```
-Name: Mailchimp__ApiKey
-Value: ***REMOVED***
+   ```
+   Name: Mailchimp__ApiKey
+   Value: YOUR_MAILCHIMP_API_KEY_HERE
 
-Name: Mailchimp__ListId
+   Name: Mailchimp__ListId
 Value: YOUR_ACTUAL_MAILCHIMP_LIST_ID
 
 Name: Mailchimp__DataCenter

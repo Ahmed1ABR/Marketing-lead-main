@@ -25,7 +25,7 @@ Azure Portal → abrmarketing → Configuration → Application Settings
 
 Add these:
 ```
-Mailchimp__ApiKey = ***REMOVED***
+Mailchimp__ApiKey = YOUR_MAILCHIMP_API_KEY
 Mailchimp__ListId = YOUR_MAILCHIMP_LIST_ID
 Mailchimp__DataCenter = us3
 ```

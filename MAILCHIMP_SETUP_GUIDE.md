@@ -29,7 +29,7 @@ Once you have your List ID, update these files:
   "Values": {
     "AzureWebJobsStorage": "UseDevelopmentStorage=true",
     "FUNCTIONS_WORKER_RUNTIME": "node",
-    "MAILCHIMP_API_KEY": "***REMOVED***",
+    "MAILCHIMP_API_KEY": "YOUR_MAILCHIMP_API_KEY",
     "MAILCHIMP_LIST_ID": "YOUR_ACTUAL_LIST_ID_HERE"
   }
 }
@@ -37,7 +37,7 @@ Once you have your List ID, update these files:
 
 #### **For Azure Deployment** (Environment Variables):
 ```bash
-MAILCHIMP_API_KEY=***REMOVED***
+MAILCHIMP_API_KEY=YOUR_MAILCHIMP_API_KEY
 MAILCHIMP_LIST_ID=YOUR_ACTUAL_LIST_ID_HERE
 ```
 
@@ -185,7 +185,7 @@ export const PRODUCT_TAGS = {
 ### **Common Issues**
 
 1. **"Invalid API Key" Error**
-   - Verify the API key is correct: `***REMOVED***`
+   - Verify the API key is correct: `YOUR_MAILCHIMP_API_KEY`
    - Check that the key has proper permissions
 
 2. **"List ID Not Found" Error**
@@ -208,7 +208,7 @@ az functionapp logs tail --resource-group your-rg --name your-function-app
 
 # Test API key validity
 curl -X GET "https://us3.api.mailchimp.com/3.0/ping" \
-  -H "Authorization: Basic $(echo -n 'anystring:***REMOVED***' | base64)"
+  -H "Authorization: Basic $(echo -n 'anystring:YOUR_MAILCHIMP_API_KEY' | base64)"
 ```
 
 ## 📞 **Support**
