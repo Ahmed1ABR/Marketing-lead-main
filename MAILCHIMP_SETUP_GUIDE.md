@@ -3,7 +3,7 @@
 ## ✅ **What's Been Implemented**
 
 Your Mailchimp integration is now fully configured with:
-- ✅ **API Key**: `***REMOVED***` (US3 data center)
+- ✅ **API Key**: Get from Mailchimp (format: `xxxxxxxx-us3`)
 - ✅ **Smart Tagging System**: Different tags for each form type
 - ✅ **Form-Specific Organization**: Leads automatically categorized
 - ✅ **Product Interest Tracking**: EPM vs SRA interest tracking

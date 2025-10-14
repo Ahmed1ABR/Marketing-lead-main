@@ -76,7 +76,27 @@ Thumbs.db
 dist/
 build/
 out/
+publish/
+
+# .NET Build artifacts
+bin/
+obj/
+*.dll
+*.pdb
+*.exe
+
+# .NET Configuration files with secrets
+appsettings.json
+appsettings.Development.json
+appsettings.Production.json
+
+# Deployment packages
+*.zip
+abrmarketing-deployment.zip
+dotnet-clean-deploy.zip
+dotnet-deploy.zip
 
 # Temporary files
 tmp/
-temp/ 
+temp/
+archive/ 
