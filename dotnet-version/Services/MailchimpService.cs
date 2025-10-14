@@ -97,7 +97,7 @@ namespace CybersecurityLandingPage.Services
                 var subscriberData = PrepareDemoMailchimpData(formData);
                 var result = await SubscribeToMailchimpAsync(subscriberData);
                 
-                _logger.LogInformation("Successfully processed Demo Request form submission for {Email}", formData.Email);
+                _logger.LogInformation("Successfully processed Demo Request form submission for {Email}", formData.WorkEmail);
                 
                 return new ApiResponse
                 {
@@ -112,7 +112,7 @@ namespace CybersecurityLandingPage.Services
             }
             catch (Exception ex)
             {
-                _logger.LogError(ex, "Error processing demo form submission for {Email}", formData.Email);
+                _logger.LogError(ex, "Error processing demo form submission for {Email}", formData.WorkEmail);
                 return new ApiResponse
                 {
                     Success = false,
@@ -173,20 +173,29 @@ namespace CybersecurityLandingPage.Services
         private MailchimpSubscriberData PrepareDemoMailchimpData(DemoFormData formData)
         {
             var tags = new List<string> { TagConfiguration.FormTags.DEMO_REQUEST };
+            
+            // Add product-specific tags
+            if (formData.Products.Contains("epm"))
+            {
+                tags.Add(TagConfiguration.ProductTags.EPM);
+            }
+            if (formData.Products.Contains("sra"))
+            {
+                tags.Add(TagConfiguration.ProductTags.SRA);
+            }
 
             return new MailchimpSubscriberData
             {
-                EmailAddress = formData.Email,
+                EmailAddress = formData.WorkEmail,
                 Status = "subscribed",
                 MergeFields = new Dictionary<string, object>
                 {
                     ["FNAME"] = formData.FullName.Split(' ')[0],
                     ["LNAME"] = string.Join(" ", formData.FullName.Split(' ').Skip(1)),
-                    ["COMPANY"] = formData.Company,
+                    ["COMPANY"] = formData.CompanyName,
                     ["PHONE"] = formData.Phone,
-                    ["PRODUCT_INTEREST"] = formData.ProductInterest ?? "",
-                    ["COMPANY_SIZE"] = formData.CompanySize ?? "",
-                    ["USE_CASE"] = formData.UseCase ?? ""
+                    ["COUNTRY"] = formData.Country,
+                    ["PRODUCT_INTEREST"] = string.Join(", ", formData.Products.Select(p => p.ToUpper()))
                 },
                 Tags = tags
             };

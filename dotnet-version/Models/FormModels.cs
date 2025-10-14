@@ -78,20 +78,26 @@ namespace CybersecurityLandingPage.Models
     {
         [Required]
         [EmailAddress]
-        public string Email { get; set; } = string.Empty;
+        public string WorkEmail { get; set; } = string.Empty;
         
         [Required]
         public string FullName { get; set; } = string.Empty;
         
         [Required]
-        public string Company { get; set; } = string.Empty;
+        public string CompanyName { get; set; } = string.Empty;
         
         [Required]
         public string Phone { get; set; } = string.Empty;
         
-        public string? ProductInterest { get; set; }
-        public string? CompanySize { get; set; }
-        public string? UseCase { get; set; }
+        [Required]
+        public string Country { get; set; } = string.Empty;
+        
+        [Required]
+        public List<string> Products { get; set; } = new();
+        
+        // Interface implementation
+        public string Email => WorkEmail;
+        public string Company => CompanyName;
     }
 
     // Mailchimp subscriber data

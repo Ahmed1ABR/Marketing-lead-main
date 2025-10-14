@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "zYA9zWfEEKfN4agMJsOf8IPryqiiUTqRssc1HKUuTe0=",
+  "Hash": "KGfO+knNHkHkGXxUGXYSs9P0od7VYMd76L1JoJXT89k=",
   "Source": "CybersecurityLandingPage",
   "BasePath": "_content/CybersecurityLandingPage",
   "Mode": "Default",
@@ -16,48 +16,6 @@
     }
   ],
   "Assets": [
-    {
-      "Identity": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/obj/Release/net9.0/compressed/ac9frg66h0-n9cyqxp8ms.gz",
-      "SourceId": "CybersecurityLandingPage",
-      "SourceType": "Discovered",
-      "ContentRoot": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/obj/Release/net9.0/compressed/",
-      "BasePath": "_content/CybersecurityLandingPage",
-      "RelativePath": "assets/index-b36bae81.js#[.{fingerprint=n9cyqxp8ms}]?.map.gz",
-      "AssetKind": "All",
-      "AssetMode": "All",
-      "AssetRole": "Alternative",
-      "AssetMergeBehavior": "",
-      "AssetMergeSource": "",
-      "RelatedAsset": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/assets/index-b36bae81.js.map",
-      "AssetTraitName": "Content-Encoding",
-      "AssetTraitValue": "gzip",
-      "Fingerprint": "eoc1d0d15c",
-      "Integrity": "ksw6vW8zB1fTqUZj8dAM2VBZnXikTCAWIVtnIY93YDQ=",
-      "CopyToOutputDirectory": "Never",
-      "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/assets/index-b36bae81.js.map"
-    },
-    {
-      "Identity": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/obj/Release/net9.0/compressed/bkmpmymx0v-guri556nwf.gz",
-      "SourceId": "CybersecurityLandingPage",
-      "SourceType": "Discovered",
-      "ContentRoot": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/obj/Release/net9.0/compressed/",
-      "BasePath": "_content/CybersecurityLandingPage",
-      "RelativePath": "assets/index-b36bae81#[.{fingerprint=guri556nwf}]?.js.gz",
-      "AssetKind": "All",
-      "AssetMode": "All",
-      "AssetRole": "Alternative",
-      "AssetMergeBehavior": "",
-      "AssetMergeSource": "",
-      "RelatedAsset": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/assets/index-b36bae81.js",
-      "AssetTraitName": "Content-Encoding",
-      "AssetTraitValue": "gzip",
-      "Fingerprint": "5t4e7e9owk",
-      "Integrity": "JwHQwV4RpYbwcyDfCzhZd8qdC3Vz+epJj43zAA1Rak0=",
-      "CopyToOutputDirectory": "Never",
-      "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/assets/index-b36bae81.js"
-    },
     {
       "Identity": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/obj/Release/net9.0/compressed/egumbv5d7a-nto4jvg21z.gz",
       "SourceId": "CybersecurityLandingPage",
@@ -120,48 +78,6 @@
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/site.webmanifest"
-    },
-    {
-      "Identity": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/obj/Release/net9.0/compressed/publish/ac9frg66h0-n9cyqxp8ms.br",
-      "SourceId": "CybersecurityLandingPage",
-      "SourceType": "Discovered",
-      "ContentRoot": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/obj/Release/net9.0/compressed/publish/",
-      "BasePath": "_content/CybersecurityLandingPage",
-      "RelativePath": "assets/index-b36bae81.js#[.{fingerprint=n9cyqxp8ms}]?.map.br",
-      "AssetKind": "All",
-      "AssetMode": "All",
-      "AssetRole": "Alternative",
-      "AssetMergeBehavior": "",
-      "AssetMergeSource": "",
-      "RelatedAsset": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/assets/index-b36bae81.js.map",
-      "AssetTraitName": "Content-Encoding",
-      "AssetTraitValue": "br",
-      "Fingerprint": "em6xs0v1ev",
-      "Integrity": "xmvQxnwOiMdOcv4Mdc4xO3LXPfURkrbTDU5+UCWByjA=",
-      "CopyToOutputDirectory": "Never",
-      "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/assets/index-b36bae81.js.map"
-    },
-    {
-      "Identity": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/obj/Release/net9.0/compressed/publish/bkmpmymx0v-guri556nwf.br",
-      "SourceId": "CybersecurityLandingPage",
-      "SourceType": "Discovered",
-      "ContentRoot": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/obj/Release/net9.0/compressed/publish/",
-      "BasePath": "_content/CybersecurityLandingPage",
-      "RelativePath": "assets/index-b36bae81#[.{fingerprint=guri556nwf}]?.js.br",
-      "AssetKind": "All",
-      "AssetMode": "All",
-      "AssetRole": "Alternative",
-      "AssetMergeBehavior": "",
-      "AssetMergeSource": "",
-      "RelatedAsset": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/assets/index-b36bae81.js",
-      "AssetTraitName": "Content-Encoding",
-      "AssetTraitValue": "br",
-      "Fingerprint": "d0ej215ed5",
-      "Integrity": "U3xgQEAJEdrSNkgyu1tjVMfZ8tdL5Y6e9SkUuWESjj8=",
-      "CopyToOutputDirectory": "Never",
-      "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/assets/index-b36bae81.js"
     },
     {
       "Identity": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/obj/Release/net9.0/compressed/publish/egumbv5d7a-nto4jvg21z.br",
@@ -500,48 +416,6 @@
       "OriginalItemSpec": "wwwroot/assets/index-2430e432.css"
     },
     {
-      "Identity": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/assets/index-b36bae81.js",
-      "SourceId": "CybersecurityLandingPage",
-      "SourceType": "Discovered",
-      "ContentRoot": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/",
-      "BasePath": "_content/CybersecurityLandingPage",
-      "RelativePath": "assets/index-b36bae81#[.{fingerprint}]?.js",
-      "AssetKind": "All",
-      "AssetMode": "All",
-      "AssetRole": "Primary",
-      "AssetMergeBehavior": "",
-      "AssetMergeSource": "",
-      "RelatedAsset": "",
-      "AssetTraitName": "",
-      "AssetTraitValue": "",
-      "Fingerprint": "guri556nwf",
-      "Integrity": "eNZADltgeZ4sEvJau4/zrNMowADJH7p5YilMxmMV47A=",
-      "CopyToOutputDirectory": "Never",
-      "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/assets/index-b36bae81.js"
-    },
-    {
-      "Identity": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/assets/index-b36bae81.js.map",
-      "SourceId": "CybersecurityLandingPage",
-      "SourceType": "Discovered",
-      "ContentRoot": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/",
-      "BasePath": "_content/CybersecurityLandingPage",
-      "RelativePath": "assets/index-b36bae81.js#[.{fingerprint}]?.map",
-      "AssetKind": "All",
-      "AssetMode": "All",
-      "AssetRole": "Primary",
-      "AssetMergeBehavior": "",
-      "AssetMergeSource": "",
-      "RelatedAsset": "",
-      "AssetTraitName": "",
-      "AssetTraitValue": "",
-      "Fingerprint": "n9cyqxp8ms",
-      "Integrity": "ZX8N+kxLS6OUX842YOG2XPoDaUYtKPkT4iO05B0zd0g=",
-      "CopyToOutputDirectory": "Never",
-      "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/assets/index-b36bae81.js.map"
-    },
-    {
       "Identity": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/background-image.png",
       "SourceId": "CybersecurityLandingPage",
       "SourceType": "Discovered",
@@ -818,7 +692,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:17 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -863,7 +737,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:17 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -900,7 +774,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:17 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -945,7 +819,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:17 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -982,7 +856,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:17 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -1027,7 +901,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:17 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -1064,7 +938,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:17 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -1109,7 +983,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:17 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -1146,7 +1020,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:17 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -1191,7 +1065,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:17 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -1228,7 +1102,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:17 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -1273,7 +1147,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:17 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -1312,7 +1186,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:18 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -1367,7 +1241,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:18 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -1420,7 +1294,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:18 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -1457,7 +1331,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:18 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -1502,7 +1376,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:18 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -1549,7 +1423,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:18 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -1604,7 +1478,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:18 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -1657,7 +1531,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:18 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -1694,7 +1568,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:18 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -1739,7 +1613,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:18 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -1786,7 +1660,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:18 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -1849,7 +1723,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:18 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -1910,7 +1784,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:18 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -1955,7 +1829,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:18 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2008,7 +1882,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:18 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2063,7 +1937,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:18 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2126,7 +2000,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:18 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2187,7 +2061,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:18 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2232,7 +2106,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:18 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2285,7 +2159,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:18 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2340,7 +2214,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:18 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2403,7 +2277,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:18 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2464,7 +2338,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:18 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2509,7 +2383,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:18 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2562,7 +2436,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:18 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2617,7 +2491,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:18 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2672,7 +2546,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:18 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2725,7 +2599,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:18 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2762,7 +2636,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:18 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2807,7 +2681,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:18 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2826,1034 +2700,6 @@
         {
           "Name": "integrity",
           "Value": "sha256-vTyWbxaclrV9QXcBxPV9e/TCOI3V2cLvOHTnMbt1SXk="
-        }
-      ]
-    },
-    {
-      "Route": "assets/index-b36bae81.guri556nwf.js",
-      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/obj/Release/net9.0/compressed/bkmpmymx0v-guri556nwf.gz",
-      "Selectors": [
-        {
-          "Name": "Content-Encoding",
-          "Value": "gzip",
-          "Quality": "0.000005505456"
-        }
-      ],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "181637"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"JwHQwV4RpYbwcyDfCzhZd8qdC3Vz+epJj43zAA1Rak0=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:04:40 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "max-age=31536000, immutable"
-        },
-        {
-          "Name": "Content-Encoding",
-          "Value": "gzip"
-        },
-        {
-          "Name": "Vary",
-          "Value": "Content-Encoding"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "text/javascript"
-        },
-        {
-          "Name": "ETag",
-          "Value": "W/\"eNZADltgeZ4sEvJau4/zrNMowADJH7p5YilMxmMV47A=\""
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "fingerprint",
-          "Value": "guri556nwf"
-        },
-        {
-          "Name": "label",
-          "Value": "assets/index-b36bae81.js"
-        },
-        {
-          "Name": "integrity",
-          "Value": "sha256-eNZADltgeZ4sEvJau4/zrNMowADJH7p5YilMxmMV47A="
-        }
-      ]
-    },
-    {
-      "Route": "assets/index-b36bae81.guri556nwf.js",
-      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/obj/Release/net9.0/compressed/publish/bkmpmymx0v-guri556nwf.br",
-      "Selectors": [
-        {
-          "Name": "Content-Encoding",
-          "Value": "br",
-          "Quality": "0.000006379585"
-        }
-      ],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "156749"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"U3xgQEAJEdrSNkgyu1tjVMfZ8tdL5Y6e9SkUuWESjj8=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:04:40 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "max-age=31536000, immutable"
-        },
-        {
-          "Name": "Content-Encoding",
-          "Value": "br"
-        },
-        {
-          "Name": "Vary",
-          "Value": "Content-Encoding"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "text/javascript"
-        },
-        {
-          "Name": "ETag",
-          "Value": "W/\"eNZADltgeZ4sEvJau4/zrNMowADJH7p5YilMxmMV47A=\""
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "fingerprint",
-          "Value": "guri556nwf"
-        },
-        {
-          "Name": "label",
-          "Value": "assets/index-b36bae81.js"
-        },
-        {
-          "Name": "integrity",
-          "Value": "sha256-eNZADltgeZ4sEvJau4/zrNMowADJH7p5YilMxmMV47A="
-        }
-      ]
-    },
-    {
-      "Route": "assets/index-b36bae81.guri556nwf.js",
-      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/assets/index-b36bae81.js",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "544970"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "text/javascript"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"eNZADltgeZ4sEvJau4/zrNMowADJH7p5YilMxmMV47A=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:04:40 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "max-age=31536000, immutable"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "fingerprint",
-          "Value": "guri556nwf"
-        },
-        {
-          "Name": "label",
-          "Value": "assets/index-b36bae81.js"
-        },
-        {
-          "Name": "integrity",
-          "Value": "sha256-eNZADltgeZ4sEvJau4/zrNMowADJH7p5YilMxmMV47A="
-        }
-      ]
-    },
-    {
-      "Route": "assets/index-b36bae81.guri556nwf.js.br",
-      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/obj/Release/net9.0/compressed/publish/bkmpmymx0v-guri556nwf.br",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "156749"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "text/javascript"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"U3xgQEAJEdrSNkgyu1tjVMfZ8tdL5Y6e9SkUuWESjj8=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:04:40 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "max-age=31536000, immutable"
-        },
-        {
-          "Name": "Content-Encoding",
-          "Value": "br"
-        },
-        {
-          "Name": "Vary",
-          "Value": "Content-Encoding"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "fingerprint",
-          "Value": "guri556nwf"
-        },
-        {
-          "Name": "label",
-          "Value": "assets/index-b36bae81.js.br"
-        },
-        {
-          "Name": "integrity",
-          "Value": "sha256-U3xgQEAJEdrSNkgyu1tjVMfZ8tdL5Y6e9SkUuWESjj8="
-        }
-      ]
-    },
-    {
-      "Route": "assets/index-b36bae81.guri556nwf.js.gz",
-      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/obj/Release/net9.0/compressed/bkmpmymx0v-guri556nwf.gz",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "181637"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "text/javascript"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"JwHQwV4RpYbwcyDfCzhZd8qdC3Vz+epJj43zAA1Rak0=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:04:40 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "max-age=31536000, immutable"
-        },
-        {
-          "Name": "Content-Encoding",
-          "Value": "gzip"
-        },
-        {
-          "Name": "Vary",
-          "Value": "Content-Encoding"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "fingerprint",
-          "Value": "guri556nwf"
-        },
-        {
-          "Name": "label",
-          "Value": "assets/index-b36bae81.js.gz"
-        },
-        {
-          "Name": "integrity",
-          "Value": "sha256-JwHQwV4RpYbwcyDfCzhZd8qdC3Vz+epJj43zAA1Rak0="
-        }
-      ]
-    },
-    {
-      "Route": "assets/index-b36bae81.js",
-      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/obj/Release/net9.0/compressed/bkmpmymx0v-guri556nwf.gz",
-      "Selectors": [
-        {
-          "Name": "Content-Encoding",
-          "Value": "gzip",
-          "Quality": "0.000005505456"
-        }
-      ],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "181637"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"JwHQwV4RpYbwcyDfCzhZd8qdC3Vz+epJj43zAA1Rak0=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:04:40 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "no-cache"
-        },
-        {
-          "Name": "Content-Encoding",
-          "Value": "gzip"
-        },
-        {
-          "Name": "Vary",
-          "Value": "Content-Encoding"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "text/javascript"
-        },
-        {
-          "Name": "ETag",
-          "Value": "W/\"eNZADltgeZ4sEvJau4/zrNMowADJH7p5YilMxmMV47A=\""
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "integrity",
-          "Value": "sha256-eNZADltgeZ4sEvJau4/zrNMowADJH7p5YilMxmMV47A="
-        }
-      ]
-    },
-    {
-      "Route": "assets/index-b36bae81.js",
-      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/obj/Release/net9.0/compressed/publish/bkmpmymx0v-guri556nwf.br",
-      "Selectors": [
-        {
-          "Name": "Content-Encoding",
-          "Value": "br",
-          "Quality": "0.000006379585"
-        }
-      ],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "156749"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"U3xgQEAJEdrSNkgyu1tjVMfZ8tdL5Y6e9SkUuWESjj8=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:04:40 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "no-cache"
-        },
-        {
-          "Name": "Content-Encoding",
-          "Value": "br"
-        },
-        {
-          "Name": "Vary",
-          "Value": "Content-Encoding"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "text/javascript"
-        },
-        {
-          "Name": "ETag",
-          "Value": "W/\"eNZADltgeZ4sEvJau4/zrNMowADJH7p5YilMxmMV47A=\""
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "integrity",
-          "Value": "sha256-eNZADltgeZ4sEvJau4/zrNMowADJH7p5YilMxmMV47A="
-        }
-      ]
-    },
-    {
-      "Route": "assets/index-b36bae81.js",
-      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/assets/index-b36bae81.js",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "544970"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "text/javascript"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"eNZADltgeZ4sEvJau4/zrNMowADJH7p5YilMxmMV47A=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:04:40 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "no-cache"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "integrity",
-          "Value": "sha256-eNZADltgeZ4sEvJau4/zrNMowADJH7p5YilMxmMV47A="
-        }
-      ]
-    },
-    {
-      "Route": "assets/index-b36bae81.js.br",
-      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/obj/Release/net9.0/compressed/publish/bkmpmymx0v-guri556nwf.br",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "156749"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "text/javascript"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"U3xgQEAJEdrSNkgyu1tjVMfZ8tdL5Y6e9SkUuWESjj8=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:04:40 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "no-cache"
-        },
-        {
-          "Name": "Content-Encoding",
-          "Value": "br"
-        },
-        {
-          "Name": "Vary",
-          "Value": "Content-Encoding"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "integrity",
-          "Value": "sha256-U3xgQEAJEdrSNkgyu1tjVMfZ8tdL5Y6e9SkUuWESjj8="
-        }
-      ]
-    },
-    {
-      "Route": "assets/index-b36bae81.js.gz",
-      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/obj/Release/net9.0/compressed/bkmpmymx0v-guri556nwf.gz",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "181637"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "text/javascript"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"JwHQwV4RpYbwcyDfCzhZd8qdC3Vz+epJj43zAA1Rak0=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:04:40 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "no-cache"
-        },
-        {
-          "Name": "Content-Encoding",
-          "Value": "gzip"
-        },
-        {
-          "Name": "Vary",
-          "Value": "Content-Encoding"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "integrity",
-          "Value": "sha256-JwHQwV4RpYbwcyDfCzhZd8qdC3Vz+epJj43zAA1Rak0="
-        }
-      ]
-    },
-    {
-      "Route": "assets/index-b36bae81.js.map",
-      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/obj/Release/net9.0/compressed/ac9frg66h0-n9cyqxp8ms.gz",
-      "Selectors": [
-        {
-          "Name": "Content-Encoding",
-          "Value": "gzip",
-          "Quality": "0.000001647973"
-        }
-      ],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "606805"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"ksw6vW8zB1fTqUZj8dAM2VBZnXikTCAWIVtnIY93YDQ=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:04:40 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "no-cache"
-        },
-        {
-          "Name": "Content-Encoding",
-          "Value": "gzip"
-        },
-        {
-          "Name": "Vary",
-          "Value": "Content-Encoding"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "text/plain"
-        },
-        {
-          "Name": "ETag",
-          "Value": "W/\"ZX8N+kxLS6OUX842YOG2XPoDaUYtKPkT4iO05B0zd0g=\""
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "integrity",
-          "Value": "sha256-ZX8N+kxLS6OUX842YOG2XPoDaUYtKPkT4iO05B0zd0g="
-        }
-      ]
-    },
-    {
-      "Route": "assets/index-b36bae81.js.map",
-      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/obj/Release/net9.0/compressed/publish/ac9frg66h0-n9cyqxp8ms.br",
-      "Selectors": [
-        {
-          "Name": "Content-Encoding",
-          "Value": "br",
-          "Quality": "0.000001992925"
-        }
-      ],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "501774"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"xmvQxnwOiMdOcv4Mdc4xO3LXPfURkrbTDU5+UCWByjA=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:04:40 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "no-cache"
-        },
-        {
-          "Name": "Content-Encoding",
-          "Value": "br"
-        },
-        {
-          "Name": "Vary",
-          "Value": "Content-Encoding"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "text/plain"
-        },
-        {
-          "Name": "ETag",
-          "Value": "W/\"ZX8N+kxLS6OUX842YOG2XPoDaUYtKPkT4iO05B0zd0g=\""
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "integrity",
-          "Value": "sha256-ZX8N+kxLS6OUX842YOG2XPoDaUYtKPkT4iO05B0zd0g="
-        }
-      ]
-    },
-    {
-      "Route": "assets/index-b36bae81.js.map",
-      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/assets/index-b36bae81.js.map",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "2421543"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "text/plain"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"ZX8N+kxLS6OUX842YOG2XPoDaUYtKPkT4iO05B0zd0g=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:04:40 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "no-cache"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "integrity",
-          "Value": "sha256-ZX8N+kxLS6OUX842YOG2XPoDaUYtKPkT4iO05B0zd0g="
-        }
-      ]
-    },
-    {
-      "Route": "assets/index-b36bae81.js.map.br",
-      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/obj/Release/net9.0/compressed/publish/ac9frg66h0-n9cyqxp8ms.br",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "501774"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "text/plain"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"xmvQxnwOiMdOcv4Mdc4xO3LXPfURkrbTDU5+UCWByjA=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:04:40 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "no-cache"
-        },
-        {
-          "Name": "Content-Encoding",
-          "Value": "br"
-        },
-        {
-          "Name": "Vary",
-          "Value": "Content-Encoding"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "integrity",
-          "Value": "sha256-xmvQxnwOiMdOcv4Mdc4xO3LXPfURkrbTDU5+UCWByjA="
-        }
-      ]
-    },
-    {
-      "Route": "assets/index-b36bae81.js.map.gz",
-      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/obj/Release/net9.0/compressed/ac9frg66h0-n9cyqxp8ms.gz",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "606805"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "text/plain"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"ksw6vW8zB1fTqUZj8dAM2VBZnXikTCAWIVtnIY93YDQ=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:04:40 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "no-cache"
-        },
-        {
-          "Name": "Content-Encoding",
-          "Value": "gzip"
-        },
-        {
-          "Name": "Vary",
-          "Value": "Content-Encoding"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "integrity",
-          "Value": "sha256-ksw6vW8zB1fTqUZj8dAM2VBZnXikTCAWIVtnIY93YDQ="
-        }
-      ]
-    },
-    {
-      "Route": "assets/index-b36bae81.js.n9cyqxp8ms.map",
-      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/obj/Release/net9.0/compressed/ac9frg66h0-n9cyqxp8ms.gz",
-      "Selectors": [
-        {
-          "Name": "Content-Encoding",
-          "Value": "gzip",
-          "Quality": "0.000001647973"
-        }
-      ],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "606805"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"ksw6vW8zB1fTqUZj8dAM2VBZnXikTCAWIVtnIY93YDQ=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:04:40 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "max-age=31536000, immutable"
-        },
-        {
-          "Name": "Content-Encoding",
-          "Value": "gzip"
-        },
-        {
-          "Name": "Vary",
-          "Value": "Content-Encoding"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "text/plain"
-        },
-        {
-          "Name": "ETag",
-          "Value": "W/\"ZX8N+kxLS6OUX842YOG2XPoDaUYtKPkT4iO05B0zd0g=\""
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "fingerprint",
-          "Value": "n9cyqxp8ms"
-        },
-        {
-          "Name": "label",
-          "Value": "assets/index-b36bae81.js.map"
-        },
-        {
-          "Name": "integrity",
-          "Value": "sha256-ZX8N+kxLS6OUX842YOG2XPoDaUYtKPkT4iO05B0zd0g="
-        }
-      ]
-    },
-    {
-      "Route": "assets/index-b36bae81.js.n9cyqxp8ms.map",
-      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/obj/Release/net9.0/compressed/publish/ac9frg66h0-n9cyqxp8ms.br",
-      "Selectors": [
-        {
-          "Name": "Content-Encoding",
-          "Value": "br",
-          "Quality": "0.000001992925"
-        }
-      ],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "501774"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"xmvQxnwOiMdOcv4Mdc4xO3LXPfURkrbTDU5+UCWByjA=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:04:40 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "max-age=31536000, immutable"
-        },
-        {
-          "Name": "Content-Encoding",
-          "Value": "br"
-        },
-        {
-          "Name": "Vary",
-          "Value": "Content-Encoding"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "text/plain"
-        },
-        {
-          "Name": "ETag",
-          "Value": "W/\"ZX8N+kxLS6OUX842YOG2XPoDaUYtKPkT4iO05B0zd0g=\""
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "fingerprint",
-          "Value": "n9cyqxp8ms"
-        },
-        {
-          "Name": "label",
-          "Value": "assets/index-b36bae81.js.map"
-        },
-        {
-          "Name": "integrity",
-          "Value": "sha256-ZX8N+kxLS6OUX842YOG2XPoDaUYtKPkT4iO05B0zd0g="
-        }
-      ]
-    },
-    {
-      "Route": "assets/index-b36bae81.js.n9cyqxp8ms.map",
-      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/wwwroot/assets/index-b36bae81.js.map",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "2421543"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "text/plain"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"ZX8N+kxLS6OUX842YOG2XPoDaUYtKPkT4iO05B0zd0g=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:04:40 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "max-age=31536000, immutable"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "fingerprint",
-          "Value": "n9cyqxp8ms"
-        },
-        {
-          "Name": "label",
-          "Value": "assets/index-b36bae81.js.map"
-        },
-        {
-          "Name": "integrity",
-          "Value": "sha256-ZX8N+kxLS6OUX842YOG2XPoDaUYtKPkT4iO05B0zd0g="
-        }
-      ]
-    },
-    {
-      "Route": "assets/index-b36bae81.js.n9cyqxp8ms.map.br",
-      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/obj/Release/net9.0/compressed/publish/ac9frg66h0-n9cyqxp8ms.br",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "501774"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "text/plain"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"xmvQxnwOiMdOcv4Mdc4xO3LXPfURkrbTDU5+UCWByjA=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:04:40 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "max-age=31536000, immutable"
-        },
-        {
-          "Name": "Content-Encoding",
-          "Value": "br"
-        },
-        {
-          "Name": "Vary",
-          "Value": "Content-Encoding"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "fingerprint",
-          "Value": "n9cyqxp8ms"
-        },
-        {
-          "Name": "label",
-          "Value": "assets/index-b36bae81.js.map.br"
-        },
-        {
-          "Name": "integrity",
-          "Value": "sha256-xmvQxnwOiMdOcv4Mdc4xO3LXPfURkrbTDU5+UCWByjA="
-        }
-      ]
-    },
-    {
-      "Route": "assets/index-b36bae81.js.n9cyqxp8ms.map.gz",
-      "AssetFile": "/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/obj/Release/net9.0/compressed/ac9frg66h0-n9cyqxp8ms.gz",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "606805"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "text/plain"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"ksw6vW8zB1fTqUZj8dAM2VBZnXikTCAWIVtnIY93YDQ=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:04:40 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "max-age=31536000, immutable"
-        },
-        {
-          "Name": "Content-Encoding",
-          "Value": "gzip"
-        },
-        {
-          "Name": "Vary",
-          "Value": "Content-Encoding"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "fingerprint",
-          "Value": "n9cyqxp8ms"
-        },
-        {
-          "Name": "label",
-          "Value": "assets/index-b36bae81.js.map.gz"
-        },
-        {
-          "Name": "integrity",
-          "Value": "sha256-ksw6vW8zB1fTqUZj8dAM2VBZnXikTCAWIVtnIY93YDQ="
         }
       ]
     },
@@ -3880,7 +2726,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:17 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -3917,7 +2763,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:17 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -3962,7 +2808,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:17 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -3999,7 +2845,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:17 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -4044,7 +2890,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:17 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -4089,7 +2935,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:17 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -4126,7 +2972,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:17 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -4163,7 +3009,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:17 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -4208,7 +3054,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:17 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -4253,7 +3099,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:17 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -4290,7 +3136,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:17 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -4335,7 +3181,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:17 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -4372,7 +3218,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:17 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -4417,7 +3263,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:17 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -4454,7 +3300,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:17 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -4499,7 +3345,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:17 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -4536,7 +3382,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:17 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -4573,7 +3419,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:17 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -4620,7 +3466,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:18 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -4683,7 +3529,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:18 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -4744,7 +3590,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:18 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -4789,7 +3635,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:18 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -4842,7 +3688,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:18 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -4897,7 +3743,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:18 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -4952,7 +3798,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:18 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -5005,7 +3851,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:18 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -5042,7 +3888,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:18 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -5087,7 +3933,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:18 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -5134,7 +3980,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:17 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -5197,7 +4043,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:17 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -5258,7 +4104,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:17 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -5303,7 +4149,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:17 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -5356,7 +4202,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:17 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -5411,7 +4257,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:17 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -5466,7 +4312,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:17 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -5519,7 +4365,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:17 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -5556,7 +4402,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:17 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -5601,7 +4447,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:17 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -5646,7 +4492,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:17 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -5691,7 +4537,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 22 Sep 2025 07:05:02 GMT"
+          "Value": "Tue, 14 Oct 2025 21:09:17 GMT"
         },
         {
           "Name": "Cache-Control",

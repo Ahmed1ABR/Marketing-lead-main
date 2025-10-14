@@ -46,3 +46,9 @@
 /Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/obj/Debug/net9.0/CybersecurityLandingPage.pdb
 /Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/obj/Debug/net9.0/CybersecurityLandingPage.genruntimeconfig.cache
 /Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/obj/Debug/net9.0/ref/CybersecurityLandingPage.dll
+/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/bin/Debug/net9.0/publish/web.config
+/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/bin/Debug/net9.0/publish/appsettings.Development.json
+/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/bin/Debug/net9.0/publish/appsettings.json
+/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/bin/Debug/net9.0/publish/CybersecurityLandingPage.deps.json
+/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/bin/Debug/net9.0/publish/CybersecurityLandingPage.runtimeconfig.json
+/Users/ahmedzahidakhundzada/Downloads/Marketing-lead-main/dotnet-version/bin/Debug/net9.0/publish/CybersecurityLandingPage.staticwebassets.endpoints.json

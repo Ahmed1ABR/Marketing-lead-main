@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CybersecurityLandingPage")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e987e059d0afc66b087ff0199a330fb10fe25ffe")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8232e2755b6cbfda43f5d4d3fb67c6d12e67f893")]
 [assembly: System.Reflection.AssemblyProductAttribute("CybersecurityLandingPage")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CybersecurityLandingPage")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
