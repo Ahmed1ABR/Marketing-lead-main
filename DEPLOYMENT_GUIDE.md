@@ -120,7 +120,7 @@ az webapp config appsettings set \
   --resource-group <your-rg> \
   --name abrmarketing \
   --settings \
-    Mailchimp__ApiKey="***REMOVED***" \
+    Mailchimp__ApiKey="YOUR_MAILCHIMP_API_KEY" \
     Mailchimp__ListId="YOUR_LIST_ID" \
     Mailchimp__DataCenter="us3" \
     ASPNETCORE_ENVIRONMENT="Production"
